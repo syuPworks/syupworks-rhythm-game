@@ -1,0 +1,357 @@
+{
+  "version": 1,
+  "song": "seijaku-no-niwa",
+  "language": "ja",
+  "cps": 5,
+  "hold": 1.5,
+  "breakCost": 0,
+  "style": {
+    "mode": "window",
+    "place": "center",
+    "opacity": 0.34,
+    "fadeIn": 0.8,
+    "fadeOut": 0.5
+  },
+  "page": {
+    "rows": 11
+  },
+  "scenes": [
+    {
+      "start": 0,
+      "end": 11,
+      "text": {
+        "ja": "静寂の庭",
+        "en": "Garden of Silence",
+        "zh-Hans": "Garden of Silence",
+        "zh-Hant": "Garden of Silence",
+        "ko": "Garden of Silence",
+        "es": "Garden of Silence",
+        "fr": "Garden of Silence",
+        "hi": "Garden of Silence",
+        "pt-BR": "Garden of Silence",
+        "de": "Garden of Silence",
+        "it": "Garden of Silence"
+      },
+      "title": true,
+      "typeTime": 0,
+      "style": {
+        "mode": "subtitle",
+        "place": "center",
+        "size": 1.8,
+        "fadeIn": 3,
+        "fadeOut": 3
+      }
+    },
+    {
+      "start": 11,
+      "end": 21.84,
+      "text": {
+        "ja": "ようこそ。\nここは——貴方の精神世界。\n\nここに来たということは\nどうやら少し疲れてしまったみたいだね。",
+        "en": "Welcome.\nThis is—your inner world.\n\nThat you've come here\nmust mean you've grown\na little tired.",
+        "zh-Hans": "欢迎。\n这里是——您的精神世界。\n\n既然来到了这里，\n看来是有些累了吧。",
+        "zh-Hant": "歡迎。\n這裡是——您的精神世界。\n\n既然來到了這裡，\n看來是有些累了吧。",
+        "ko": "어서 와.\n여기는——당신의 정신세계.\n\n여기에 왔다는 건\n아무래도 조금 지쳐 버린 모양이구나.",
+        "es": "Te doy la bienvenida.\nEste es—tu mundo interior.\n\nSi has llegado hasta aquí,\nparece que el cansancio\nte ha alcanzado un poco.",
+        "fr": "Bienvenue.\nIci, c'est—ton monde intérieur.\n\nSi tu es ici, c'est sans doute\nque la fatigue a fini\npar te rattraper un peu.",
+        "hi": "स्वागत है।\nयह है——आपके मन की दुनिया।\n\nयहाँ तक आने का मतलब है,\nशायद तुम्हें थोड़ी\nथकान हो गई है।",
+        "pt-BR": "Boas-vindas.\nAqui é—o seu mundo interior.\n\nSe você chegou até aqui,\nparece que o cansaço\npesou um pouco.",
+        "de": "Willkommen.\nDies ist—deine innere Welt.\n\nWenn du hierher gefunden hast,\nbist du wohl\nein wenig müde geworden.",
+        "it": "Ti do il benvenuto.\nQuesto è—il tuo mondo interiore.\n\nSe hai trovato la via fin qui,\nsembra che la stanchezza\nti abbia raggiunto un po'."
+      },
+      "typeTime": 9.34
+    },
+    {
+      "start": 21.84,
+      "end": 32.75,
+      "text": {
+        "ja": "……いいんだよ。\nゆっくりしていきなよ。\n\nここでは誰もキミを責めないし\n何かを求めたりもしない。\n\n時間も\n痛みも\n焦りも\nすべてが溶けていく。",
+        "en": "…It's all right.\nTake your time here.\n\nNo one here will blame you,\nand no one will ask\nanything of you.\n\nTime,\npain,\nrestlessness—\nall of it melts away.",
+        "zh-Hans": "……没关系的。\n在这里好好歇一歇吧。\n\n在这里，没有人会责怪你，\n也不会向你索求什么。\n\n时间，\n痛苦，\n焦躁，\n一切都渐渐消融。",
+        "zh-Hant": "……沒關係的。\n在這裡好好歇一歇吧。\n\n在這裡，沒有人會責怪你，\n也不會向你索求什麼。\n\n時間，\n痛苦，\n焦躁，\n一切都漸漸消融。",
+        "ko": "……괜찮아.\n천천히 쉬었다 가.\n\n여기선 아무도 너를 탓하지 않고\n무언가를 바라지도 않아.\n\n시간도\n아픔도\n조급함도\n모든 게 녹아 가.",
+        "es": "…Está bien.\nQuédate un rato, sin prisa.\n\nAquí nadie te va a culpar\nni te va a pedir nada.\n\nEl tiempo,\nel dolor,\nla ansiedad—\ntodo se va disolviendo.",
+        "fr": "…Tout va bien.\nPrends ton temps, reste un peu.\n\nIci, personne ne te blâme,\net personne ne te demande rien.\n\nLe temps,\nla douleur,\nl'impatience—\ntout se dissout peu à peu.",
+        "hi": "……कोई बात नहीं।\nयहाँ आराम से रुको।\n\nयहाँ कोई तुम्हें दोष नहीं देगा,\nन ही तुमसे कुछ माँगेगा।\n\nसमय,\nदर्द,\nबेचैनी——\nसब कुछ घुलता जा रहा है।",
+        "pt-BR": "…Está tudo bem.\nFique à vontade, sem pressa.\n\nAqui ninguém vai te culpar\nnem vai te pedir nada.\n\nO tempo,\na dor,\na ansiedade—\ntudo vai se dissolvendo.",
+        "de": "…Es ist gut so.\nLass dir ruhig Zeit.\n\nHier macht dir niemand Vorwürfe,\nund niemand verlangt etwas.\n\nZeit,\nSchmerz,\nUnruhe—\nalles schmilzt dahin.",
+        "it": "…Va tutto bene.\nPrenditi il tuo tempo.\n\nQui nessuno ti rimprovera,\ne nessuno ti chiede niente.\n\nIl tempo,\nil dolore,\nl'ansia—\ntutto si scioglie piano piano."
+      },
+      "typeTime": 9.41
+    },
+    {
+      "start": 32.75,
+      "end": 43.66,
+      "text": {
+        "ja": "どうしたんだい？\n頑張っているんだね。\n\n誰も見ていないようでも\nボクはちゃんと見ているよ。\n\nキミがどれだけ我慢して\nどれだけ踏ん張ってきたかを。",
+        "en": "What's the matter?\nYou've been working so hard.\n\nEven if no one seems to see,\nI'm watching, truly.\n\nHow much you've endured,\nhow hard you've stood firm.",
+        "zh-Hans": "怎么了？\n你一直都很努力吧。\n\n即使好像谁都没在看，\n我也一直好好看着哦。\n\n看着你忍耐了多少，\n又咬牙坚持了多久。",
+        "zh-Hant": "怎麼了？\n你一直都很努力吧。\n\n即使好像誰都沒在看，\n我也一直好好看著喔。\n\n看著你忍耐了多少，\n又咬牙堅持了多久。",
+        "ko": "무슨 일이야?\n열심히 하고 있구나.\n\n아무도 안 보는 것 같아도\n나는 제대로 보고 있어.\n\n네가 얼마나 참아 왔는지\n얼마나 버텨 왔는지를.",
+        "es": "¿Qué te pasa?\nTe estás esforzando mucho.\n\nAunque parezca que nadie mira,\nyo sí lo estoy viendo:\n\ncuánto has aguantado,\ncuánto has resistido.",
+        "fr": "Qu'est-ce qui ne va pas ?\nTu fais tellement d'efforts.\n\nMême si personne ne semble voir,\nmoi, je te vois, vraiment.\n\nCombien tu as supporté,\ncombien tu as tenu bon.",
+        "hi": "क्या हुआ?\nतुमने बहुत मेहनत की है न।\n\nभले ही लगे कि कोई नहीं देख रहा,\nमेरी नज़र तुम पर है।\n\nतुमने कितना सहा है,\nकितना डटकर सामना किया है।",
+        "pt-BR": "O que houve?\nVocê tem se esforçado tanto.\n\nMesmo que pareça que ninguém vê,\neu vejo, de verdade:\n\no quanto você aguentou,\no quanto você resistiu.",
+        "de": "Was ist los?\nDu strengst dich so an.\n\nAuch wenn es so scheint,\nals würde niemand hinsehen—\nich sehe genau hin:\n\nwie viel du ertragen hast,\nwie sehr du durchgehalten hast.",
+        "it": "Che c'è?\nTi stai impegnando tanto.\n\nAnche se sembra\nche nessuno guardi,\nio ti vedo, davvero:\n\nquanto hai sopportato,\nquanto hai resistito."
+      },
+      "typeTime": 9.41
+    },
+    {
+      "start": 43.66,
+      "end": 54.57,
+      "text": {
+        "ja": "大丈夫。\n\nキミの頑張りは\nボクが一番理解している。\n\n他の人はわかっていないだけ——\nでも、責めないであげて。\n\nみんな自分の事で手一杯なだけなんだ。",
+        "en": "It's okay.\n\nHow hard you've tried—\nI know it better than anyone.\n\nOthers just don't see it—\nbut please, don't blame them.\n\nEveryone just has their hands full\nwith their own lives.",
+        "zh-Hans": "没事的。\n\n你的努力，\n我比谁都明白。\n\n别人只是不懂而已——\n但是，别去责怪他们。\n\n大家只是自顾不暇而已。",
+        "zh-Hant": "沒事的。\n\n你的努力，\n我比誰都明白。\n\n別人只是不懂而已——\n但是，別去責怪他們。\n\n大家只是自顧不暇而已。",
+        "ko": "괜찮아.\n\n너의 노력은\n내가 제일 잘 알고 있어.\n\n다른 사람들은 모를 뿐이야——\n하지만, 탓하지 말아 줘.\n\n다들 자기 일로 벅찰 뿐이야.",
+        "es": "Todo está bien.\n\nTu esfuerzo,\nyo lo entiendo mejor que nadie.\n\nLos demás solo no lo entienden—\npero, por favor, no los culpes.\n\nTodos están desbordados\ncon sus propias cosas.",
+        "fr": "Ça va aller.\n\nTes efforts,\nje les comprends\nmieux que personne.\n\nLes autres ne comprennent pas—\nmais ne leur en veux pas.\n\nTout le monde a déjà fort à faire\navec sa propre vie.",
+        "hi": "सब ठीक है।\n\nतुम्हारी मेहनत को\nमुझसे बेहतर कोई नहीं समझता।\n\nदूसरे लोग बस समझ नहीं पाते——\nपर उन्हें दोष मत देना।\n\nसब बस अपने-अपने कामों में\nउलझे हुए हैं।",
+        "pt-BR": "Vai ficar tudo bem.\n\nO seu esforço,\neu entendo melhor do que ninguém.\n\nOs outros só não percebem—\nmas, por favor, não os culpe.\n\nTodo mundo já está\nàs voltas com a própria vida.",
+        "de": "Alles wird gut.\n\nWie sehr du dich bemühst—\ndas verstehe ich am besten.\n\nDie anderen sehen es nur nicht—\ndoch sei ihnen nicht böse.\n\nAlle haben einfach\nmit sich selbst genug zu tun.",
+        "it": "Andrà tutto bene.\n\nIl tuo impegno,\nlo capisco più di chiunque.\n\nGli altri non se ne accorgono—\nma non dar loro la colpa.\n\nOgnuno è solo sommerso\ndalle proprie cose."
+      },
+      "typeTime": 9.41
+    },
+    {
+      "start": 54.57,
+      "end": 65.48,
+      "text": {
+        "ja": "人は、自分の世界の中で\n精一杯生きているだけだから。\n\nだから責めないであげて。\n\n\n許してあげて。",
+        "en": "People are only living\nas fully as they can\ninside their own worlds.\n\nSo please, don't blame them.\n\n\nForgive them.",
+        "zh-Hans": "人们只是在自己的世界里，\n拼尽全力地活着而已。\n\n所以，别去责怪他们。\n\n\n原谅他们吧。",
+        "zh-Hant": "人們只是在自己的世界裡，\n拼盡全力地活著而已。\n\n所以，別去責怪他們。\n\n\n原諒他們吧。",
+        "ko": "사람들은 자기 세계 안에서\n있는 힘껏 살아갈 뿐이니까.\n\n그러니까 탓하지 말아 줘.\n\n\n용서해 줘.",
+        "es": "Las personas solo viven\nlo mejor que pueden\ndentro de su propio mundo.\n\nPor eso, no las culpes.\n\n\nPerdónalas.",
+        "fr": "Les gens vivent simplement\nde leur mieux,\ndans leur propre monde.\n\nAlors, ne leur en veux pas.\n\n\nPardonne-leur.",
+        "hi": "लोग बस अपनी-अपनी दुनिया में\nजितना हो सके,\nउतना जी रहे हैं।\n\nइसलिए उन्हें दोष मत देना।\n\n\nउन्हें माफ़ कर देना।",
+        "pt-BR": "As pessoas só estão vivendo\no melhor que podem\ndentro do próprio mundo.\n\nPor isso, não as culpe.\n\n\nPerdoe-as.",
+        "de": "Die Menschen leben nur\nso gut sie können\nin ihrer eigenen Welt.\n\nDarum sei ihnen nicht böse.\n\n\nVergib ihnen.",
+        "it": "Le persone vivono soltanto\ncome meglio possono,\nnel proprio mondo.\n\nPer questo, non dar loro la colpa.\n\n\nPerdonale."
+      },
+      "typeTime": 9.41
+    },
+    {
+      "start": 65.48,
+      "end": 76.39,
+      "text": {
+        "ja": "世の中は、目まぐるしく変わっていくね。\n\n新しいものが生まれて\n古いものが壊れて\n\nその中で\n\n誰もが取り残されないようにと\n必死にもがいているね。",
+        "en": "The world keeps changing\nso quickly, doesn't it?\n\nNew things are born,\nold things break apart,\n\nand in the midst of it all,\n\neveryone struggles desperately\nnot to be left behind.",
+        "zh-Hans": "这个世界，变化得令人目不暇接呢。\n\n新的事物诞生，\n旧的事物崩坏，\n\n在这之中，\n\n每个人都为了不被抛下，\n拼命地挣扎着呢。",
+        "zh-Hant": "這個世界，變化得令人目不暇給呢。\n\n新的事物誕生，\n舊的事物崩壞，\n\n在這之中，\n\n每個人都為了不被拋下，\n拚命地掙扎著呢。",
+        "ko": "세상은 정신없이 변해 가네.\n\n새로운 것이 태어나고\n낡은 것이 부서지고\n\n그 속에서\n\n모두가 뒤처지지 않으려고\n필사적으로 발버둥 치고 있지.",
+        "es": "El mundo cambia\na un ritmo vertiginoso, ¿verdad?\n\nNacen cosas nuevas,\nse rompen las viejas,\n\ny en medio de todo eso,\n\ntodos luchan desesperadamente\npor no quedarse atrás.",
+        "fr": "Le monde change\nà une vitesse folle, n'est-ce pas ?\n\nDes choses nouvelles naissent,\nles anciennes se brisent,\n\net au milieu de tout cela,\n\nchacun se débat désespérément\npour ne pas être laissé de côté.",
+        "hi": "दुनिया कितनी तेज़ी से\nबदलती जा रही है, है न?\n\nनई चीज़ें जन्म लेती हैं,\nपुरानी चीज़ें टूट जाती हैं,\n\nऔर इन सबके बीच\n\nहर कोई पीछे न छूट जाने के लिए\nजी-जान से जूझ रहा है।",
+        "pt-BR": "O mundo muda\nnum ritmo vertiginoso, não é?\n\nCoisas novas nascem,\ncoisas velhas se quebram,\n\ne no meio de tudo isso,\n\ntodos lutam desesperadamente\npara não ficar para trás.",
+        "de": "Die Welt verändert sich\nso rasend schnell, nicht wahr?\n\nNeues entsteht,\nAltes zerbricht,\n\nund mittendrin\n\nkämpft jeder verzweifelt darum,\nnicht zurückzubleiben.",
+        "it": "Il mondo cambia\ncosì in fretta, vero?\n\nNascono cose nuove,\nquelle vecchie si spezzano,\n\ne in mezzo a tutto questo,\n\nognuno lotta disperatamente\nper non restare indietro."
+      },
+      "typeTime": 9.41
+    },
+    {
+      "start": 76.39,
+      "end": 87.3,
+      "text": {
+        "ja": "……キミも、\n\nそうなんだろう？",
+        "en": "…You, too—\n\nisn't that so?",
+        "zh-Hans": "……你也是，\n\n这样的吧？",
+        "zh-Hant": "……你也是，\n\n這樣的吧？",
+        "ko": "……너도,\n\n그렇지?",
+        "es": "…Tú también,\n\n¿no es así?",
+        "fr": "…Toi aussi,\n\nn'est-ce pas ?",
+        "hi": "……तुम भी,\n\nऐसे ही हो न?",
+        "pt-BR": "…Você também,\n\nnão é?",
+        "de": "…Du auch,\n\nnicht wahr?",
+        "it": "…Anche tu,\n\nnon è così?"
+      },
+      "center": true,
+      "typeTime": 2.8
+    },
+    {
+      "start": 87.3,
+      "end": 98.21,
+      "text": {
+        "ja": "安心して。\nキミは大丈夫だから。\n\nただ今は疲れているだけ。\n少し休めばいいだけ。\nここで休めばいいよ。\n\nもう頑張らなくていい。\n\nここでは息をするだけで\n存在するだけでいいんだよ。",
+        "en": "Don't worry.\nYou're going to be okay.\n\nYou're only tired right now.\nYou just need a little rest.\nYou can rest here.\n\nYou don't have to push anymore.\n\nHere, just breathing,\njust being, is enough.",
+        "zh-Hans": "放心吧。\n你不会有事的。\n\n你只是现在累了而已。\n只要稍微休息一下就好。\n在这里休息就好。\n\n已经不用再努力了。\n\n在这里，只要呼吸，\n只要存在，就足够了。",
+        "zh-Hant": "放心吧。\n你不會有事的。\n\n你只是現在累了而已。\n只要稍微休息一下就好。\n在這裡休息就好。\n\n已經不用再努力了。\n\n在這裡，只要呼吸，\n只要存在，就足夠了。",
+        "ko": "안심해.\n너는 괜찮으니까.\n\n그저 지금은 지쳤을 뿐이야.\n조금 쉬기만 하면 돼.\n여기서 쉬면 돼.\n\n이제 애쓰지 않아도 돼.\n\n여기서는 숨만 쉬어도,\n존재하기만 해도 괜찮아.",
+        "es": "No te preocupes.\nVas a estar bien.\n\nAhora solo pesa el cansancio.\nBasta con descansar un poco.\nAquí puedes descansar.\n\nYa no tienes que esforzarte.\n\nAquí basta con respirar,\nbasta con existir.",
+        "fr": "Rassure-toi.\nTout ira bien pour toi.\n\nCe n'est que la fatigue.\nIl suffit de te reposer un peu.\nIci, tu peux te reposer.\n\nTu n'as plus besoin de lutter.\n\nIci, il suffit de respirer,\nil suffit d'exister.",
+        "hi": "घबराओ मत।\nतुम्हारे साथ सब ठीक रहेगा।\n\nअभी बस थकान है, और कुछ नहीं।\nबस थोड़ा आराम चाहिए।\nयहाँ आराम कर लो।\n\nअब और जूझने की ज़रूरत नहीं।\n\nयहाँ बस साँस लेना,\nबस होना ही काफ़ी है।",
+        "pt-BR": "Não se preocupe.\nVocê vai ficar bem.\n\nAgora é só o cansaço.\nBasta descansar um pouco.\nAqui você pode descansar.\n\nNão precisa mais se esforçar.\n\nAqui, basta respirar,\nbasta existir.",
+        "de": "Keine Sorge.\nMit dir ist alles in Ordnung.\n\nDu bist jetzt nur müde.\nEin wenig Ruhe genügt.\nRuh dich hier aus.\n\nDu musst nicht mehr kämpfen.\n\nHier genügt es zu atmen,\neinfach nur da zu sein.",
+        "it": "Non preoccuparti.\nTu starai bene.\n\nAdesso è solo la stanchezza.\nBasta riposare un po'.\nQui puoi riposare.\n\nNon devi più sforzarti.\n\nQui basta respirare,\nbasta esistere."
+      },
+      "typeTime": 9.41
+    },
+    {
+      "start": 98.21,
+      "end": 109.12,
+      "text": {
+        "ja": "——ねぇ、キミは\n\nボクが誰だか、気になる？",
+        "en": "—Say, do you\n\nwonder who I am?",
+        "zh-Hans": "——呐，你会好奇\n\n我是谁吗？",
+        "zh-Hant": "——吶，你會好奇\n\n我是誰嗎？",
+        "ko": "——있잖아, 너는\n\n내가 누군지 궁금해?",
+        "es": "—Oye, dime…\n\n¿te intriga quién soy?",
+        "fr": "—Dis, tu te demandes\n\nqui je suis ?",
+        "hi": "——सुनो, क्या तुम्हें\n\nजानना है कि मैं कौन हूँ?",
+        "pt-BR": "—Ei, você quer saber\n\nquem eu sou?",
+        "de": "—Sag, fragst du dich,\n\nwer ich bin?",
+        "it": "—Ehi, dimmi…\n\nti chiedi chi sono?"
+      },
+      "center": true,
+      "typeTime": 4.2
+    },
+    {
+      "start": 109.12,
+      "end": 120.02,
+      "text": {
+        "ja": "ボクはね……キミの“中”にいる。\n\nずっと、ずっと前から。\n\nキミが生まれるよりも前から\nずっと——。\n\nずっと一緒だったんだよ。",
+        "en": "You see… I'm “inside” you.\n\nSince long, long ago.\n\nSince before you were born,\nall along—\n\nWe've always been together.",
+        "zh-Hans": "我啊……就在你的“心里”。\n\n从很久、很久以前开始。\n\n从你出生之前，\n就一直——。\n\n我们一直都在一起哦。",
+        "zh-Hant": "我啊……就在你的「心裡」。\n\n從很久、很久以前開始。\n\n從你出生之前，\n就一直——。\n\n我們一直都在一起喔。",
+        "ko": "나는 말이야……너의 “안”에 있어.\n\n아주, 아주 오래전부터.\n\n네가 태어나기도 전부터\n계속——.\n\n계속 함께였어.",
+        "es": "Yo… estoy “dentro” de ti.\n\nDesde hace mucho, mucho tiempo.\n\nDesde antes\nde que nacieras,\nsiempre—\n\nNunca nos hemos separado.",
+        "fr": "Moi… je suis « en » toi.\n\nDepuis très, très longtemps.\n\nDepuis bien avant\nta naissance,\ntoujours—\n\nOn a toujours été ensemble.",
+        "hi": "मैं…… तुम्हारे “भीतर” हूँ।\n\nबहुत, बहुत पहले से।\n\nतुम्हारे जन्म से भी पहले से,\nहमेशा——।\n\nहमारा साथ हमेशा से रहा है।",
+        "pt-BR": "Eu… estou “dentro” de você.\n\nHá muito, muito tempo.\n\nDesde antes\nde você nascer,\nsempre—\n\nNunca nos separamos.",
+        "de": "Ich… bin „in“ dir.\n\nSchon seit langer, langer Zeit.\n\nSchon bevor\ndu geboren wurdest,\nimmer—\n\nWir waren immer zusammen.",
+        "it": "Io… sono “dentro” di te.\n\nDa tanto, tanto tempo.\n\nDa prima ancora\nche tu nascessi,\nsempre—\n\nInsieme, da sempre."
+      },
+      "typeTime": 9.4
+    },
+    {
+      "start": 120.02,
+      "end": 130.93,
+      "text": {
+        "ja": "いつも、キミを見守っているんだよ。\n\n悲しいときも\n怒ったときも\n笑っているときも。\n\nそれらすべてを、ボクは見ていた。\n\nだって、キミが感じるものは全部\nボクの中で響いているんだよ。",
+        "en": "I'm always watching over you.\n\nWhen you're sad,\nwhen you're angry,\nwhen you're laughing.\n\nI saw all of it.\n\nBecause everything you feel\nechoes within me.",
+        "zh-Hans": "我一直都在守护着你哦。\n\n悲伤的时候，\n生气的时候，\n欢笑的时候。\n\n这一切，我都看在眼里。\n\n因为你所感受到的一切，\n都在我的心中回响。",
+        "zh-Hant": "我一直都在守護著你喔。\n\n悲傷的時候，\n生氣的時候，\n歡笑的時候。\n\n這一切，我都看在眼裡。\n\n因為你所感受到的一切，\n都在我的心中迴響。",
+        "ko": "언제나 너를 지켜보고 있어.\n\n슬플 때도\n화났을 때도\n웃고 있을 때도.\n\n그 모든 걸, 나는 보고 있었어.\n\n왜냐하면 네가 느끼는 건 전부\n내 안에서 울리고 있거든.",
+        "es": "Siempre velo por ti.\n\nCuando estás triste,\ncuando te enojas,\ncuando ríes.\n\nTodo eso, yo lo veía.\n\nPorque todo lo que sientes\nresuena dentro de mí.",
+        "fr": "Je veille toujours sur toi.\n\nQuand tu es triste,\nquand tu es en colère,\nquand tu ris.\n\nTout cela, je l'ai vu.\n\nCar tout ce que tu ressens\nrésonne en moi.",
+        "hi": "हमेशा तुम पर मेरी निगाह रहती है।\n\nउदासी के पलों में,\nगुस्से के पलों में,\nहँसी के पलों में भी।\n\nवह सब मैंने देखा है।\n\nक्योंकि तुम्हारा हर एहसास\nमेरे भीतर गूँजता है।",
+        "pt-BR": "Estou sempre olhando por você.\n\nQuando você está triste,\nquando está com raiva,\nquando está rindo.\n\nTudo isso, eu vi.\n\nPorque tudo o que você sente\necoa dentro de mim.",
+        "de": "Ich wache immer über dich.\n\nWenn du traurig bist,\nwenn du wütend bist,\nwenn du lachst.\n\nAll das habe ich gesehen.\n\nDenn alles, was du fühlst,\nhallt in mir wider.",
+        "it": "Veglio sempre su di te.\n\nQuando sei triste,\nquando provi rabbia,\nquando ridi.\n\nTutto questo, l'ho visto io.\n\nPerché tutto ciò che senti\nrisuona dentro di me."
+      },
+      "typeTime": 9.41
+    },
+    {
+      "start": 130.93,
+      "end": 141.84,
+      "text": {
+        "ja": "ねぇ、気づいていた？\n\nキミが涙をこらえた夜\n胸が痛んだのはボクも同じだった。\n\n誰かに優しくされたとき\nキミが感じた温かさは——\n\nボクの心でもあった。",
+        "en": "Hey, did you notice?\n\nThe nights you held back tears,\nmy chest ached just the same.\n\nWhen someone was kind to you,\nthe warmth you felt—\n\nwas my heart, too.",
+        "zh-Hans": "呐，你察觉到了吗？\n\n你强忍泪水的那些夜晚，\n我的胸口也一样疼痛。\n\n当有人温柔待你时，\n你所感受到的那份温暖——\n\n也是我的心。",
+        "zh-Hant": "吶，你察覺到了嗎？\n\n你強忍淚水的那些夜晚，\n我的胸口也一樣疼痛。\n\n當有人溫柔待你時，\n你所感受到的那份溫暖——\n\n也是我的心。",
+        "ko": "있잖아, 알고 있었어?\n\n네가 눈물을 참던 밤\n가슴이 아팠던 건\n나도 마찬가지였어.\n\n누군가 너에게 다정했을 때\n네가 느꼈던 따뜻함은——\n\n내 마음이기도 했어.",
+        "es": "Oye, ¿te habías dado cuenta?\n\nLas noches en que\ncontenías las lágrimas,\na mí también me dolía el pecho.\n\nCuando alguien fue amable contigo,\nla calidez que sentiste—\n\ntambién era mi corazón.",
+        "fr": "Dis, l'avais-tu remarqué ?\n\nLes nuits où tu retenais\ntes larmes, mon cœur\nse serrait aussi.\n\nQuand on était gentil avec toi,\nla chaleur que tu ressentais—\n\nc'était aussi mon cœur.",
+        "hi": "सुनो, क्या तुम्हें पता था?\n\nजिन रातों तुमने आँसू रोके,\nउन रातों दर्द मुझे भी हुआ था।\n\nजब किसी ने तुम्हारे साथ\nअच्छा बर्ताव किया,\nजो गर्माहट तुमने महसूस की——\n\nवह मेरा दिल भी था।",
+        "pt-BR": "Ei, você percebeu?\n\nNas noites em que você\nsegurou as lágrimas,\nmeu peito doeu também.\n\nQuando alguém foi gentil com você,\no calor que você sentiu—\n\ntambém era o meu coração.",
+        "de": "Sag, hast du es bemerkt?\n\nIn den Nächten, in denen du\ndie Tränen zurückgehalten hast,\ntat auch mir das Herz weh.\n\nDie Wärme, die du gespürt hast,\nwenn jemand freundlich zu dir war—\n\nwar auch mein Herz.",
+        "it": "Ehi, l'avevi notato?\n\nNelle notti in cui\ntrattenevi le lacrime,\nanche il mio petto soffriva.\n\nQuando qualcuno\nera gentile con te,\nil calore che sentivi—\n\nera anche il mio cuore."
+      },
+      "typeTime": 9.41
+    },
+    {
+      "start": 141.84,
+      "end": 152.75,
+      "text": {
+        "ja": "ボクとキミは、ずっと繋がっている。\n\n\n切り離せない\n\n\nひとつの存在なんだよ。",
+        "en": "You and I have always\nbeen connected.\n\n\nInseparable—\n\n\none single being.",
+        "zh-Hans": "我和你，一直都连在一起。\n\n\n无法分割的\n\n\n同一个存在哦。",
+        "zh-Hant": "我和你，一直都連在一起。\n\n\n無法分割的\n\n\n同一個存在喔。",
+        "ko": "나와 너는, 계속 이어져 있어.\n\n\n떼어 낼 수 없는\n\n\n하나의 존재야.",
+        "es": "Lo que nos une, a ti y a mí,\nnunca se ha roto.\n\n\nInseparables,\n\n\nsomos un solo ser.",
+        "fr": "Entre toi et moi,\nle lien n'a jamais cessé.\n\n\nInséparables,\n\n\nun seul et même être.",
+        "hi": "मेरा और तुम्हारा नाता\nहमेशा से जुड़ा हुआ है।\n\n\nजिसे अलग नहीं किया जा सकता,\n\n\nऐसा एक ही अस्तित्व हैं हम।",
+        "pt-BR": "Entre mim e você,\no laço nunca se rompeu.\n\n\nInseparáveis,\n\n\nsomos um só ser.",
+        "de": "Du und ich,\nwir sind seit jeher verbunden.\n\n\nUntrennbar,\n\n\nein einziges Wesen.",
+        "it": "Tra te e me, il legame\nnon si è mai spezzato.\n\n\nInseparabili,\n\n\nun unico essere."
+      },
+      "typeTime": 6.41
+    },
+    {
+      "start": 152.75,
+      "end": 163.66,
+      "text": {
+        "ja": "……ねぇ、もう少しだけ\nボクの声を聴いて。\n\n現実に戻るには、まだ早いよ。\n\n\nまだ、何かが足りない。\n\n\n忘れてしまった“キミ自身”の声を\n思い出して。",
+        "en": "…Hey, just a little longer,\nlisten to my voice.\n\nIt's too early to go back\nto reality just yet.\n\n\nSomething is still missing.\n\nRemember the forgotten voice\nof “your own self.”",
+        "zh-Hans": "……呐，再多一会儿就好，\n听听我的声音吧。\n\n现在回到现实，还太早了哦。\n\n\n还缺少了些什么。\n\n\n想起那已被遗忘的\n“你自己”的声音吧。",
+        "zh-Hant": "……吶，再多一會兒就好，\n聽聽我的聲音吧。\n\n現在回到現實，還太早了喔。\n\n\n還缺少了些什麼。\n\n\n想起那已被遺忘的\n「你自己」的聲音吧。",
+        "ko": "……있잖아, 조금만 더\n내 목소리를 들어 줘.\n\n현실로 돌아가기엔, 아직 일러.\n\n\n아직, 무언가가 부족해.\n\n\n잊어버린 “너 자신”의 목소리를\n떠올려 줘.",
+        "es": "…Oye, solo un poco más,\nescucha mi voz.\n\nTodavía es pronto\npara volver a la realidad.\n\nAún falta algo.\n\n\nRecuerda la voz olvidada\nde “tu propio ser”.",
+        "fr": "…Dis, encore un petit peu,\nécoute ma voix.\n\nIl est encore trop tôt\npour retourner à la réalité.\n\nIl manque encore quelque chose.\n\n\nSouviens-toi de la voix oubliée\nde « toi-même ».",
+        "hi": "……सुनो, बस थोड़ी देर और,\nमेरी आवाज़ सुनो।\n\nअसलियत में लौटने के लिए\nअभी बहुत जल्दी है।\n\nअभी भी कुछ कमी है।\n\n\nअपने “ख़ुद” की भूली हुई आवाज़\nयाद करो।",
+        "pt-BR": "…Ei, só mais um pouquinho,\nouça a minha voz.\n\nAinda é cedo\npara voltar à realidade.\n\nAinda falta alguma coisa.\n\n\nLembre-se da voz esquecida\ndo “seu próprio ser”.",
+        "de": "…Sag, nur noch ein wenig,\nhör meine Stimme.\n\nEs ist noch zu früh\nfür die Rückkehr in die Realität.\n\nEs fehlt noch etwas.\n\n\nErinnere dich an die vergessene\nStimme deines „Selbst“.",
+        "it": "…Ehi, ancora un pochino,\nascolta la mia voce.\n\nÈ ancora presto\nper tornare alla realtà.\n\nManca ancora qualcosa.\n\n\nRicorda la voce dimenticata\ndel tuo “io”."
+      },
+      "typeTime": 9.41
+    },
+    {
+      "start": 163.66,
+      "end": 174.23,
+      "text": {
+        "ja": "世界がどんなに冷たくても\nボクがいる。\n\n誰も理解してくれなくても\nボクは理解している。\n\nキミの光も、闇も、すべてを\n抱きしめてあげる。",
+        "en": "However cold the world may be,\nI am here.\n\nEven if no one understands you,\nI understand.\n\nYour light, your darkness,\nall of you—\nI'll hold it close.",
+        "zh-Hans": "无论世界有多冷漠，\n都有我在。\n\n就算没有人理解你，\n我也理解你。\n\n你的光明、黑暗，你的一切，\n我都会拥抱。",
+        "zh-Hant": "無論世界有多冷漠，\n都有我在。\n\n就算沒有人理解你，\n我也理解你。\n\n你的光明、黑暗，你的一切，\n我都會擁抱。",
+        "ko": "세상이 아무리 차가워도\n내가 있어.\n\n아무도 이해해 주지 않아도\n나는 이해하고 있어.\n\n너의 빛도, 어둠도, 전부\n안아 줄게.",
+        "es": "Por muy frío que sea el mundo,\naquí estoy yo.\n\nAunque nadie te entienda,\nyo te entiendo.\n\nTu luz, tu oscuridad, todo—\nlo voy a abrazar.",
+        "fr": "Aussi froid que soit le monde,\nje suis là.\n\nMême si personne ne te comprend,\nmoi, je te comprends.\n\nTa lumière, ton ombre, tout—\nje vais le serrer contre moi.",
+        "hi": "दुनिया कितनी भी ठंडी क्यों न हो,\nमैं यहाँ हूँ।\n\nचाहे कोई तुम्हें न समझे,\nमुझे तुम्हारी समझ है।\n\nतुम्हारी रोशनी,\nतुम्हारा अँधेरा, सब कुछ——\nमेरे आलिंगन में है।",
+        "pt-BR": "Por mais frio que o mundo seja,\neu estou aqui.\n\nMesmo que ninguém te entenda,\neu te entendo.\n\nSua luz, sua escuridão, tudo—\neu vou abraçar.",
+        "de": "Wie kalt die Welt auch sein mag,\nich bin da.\n\nAuch wenn dich niemand versteht,\nich verstehe dich.\n\nDein Licht, dein Dunkel, alles—\nich nehme es in den Arm.",
+        "it": "Per quanto freddo sia il mondo,\nio ci sono.\n\nAnche se nessuno ti capisce,\nio ti capisco.\n\nLa tua luce, il tuo buio, tutto—\nlo stringerò a me."
+      },
+      "typeTime": 9.07
+    },
+    {
+      "start": 174.23,
+      "end": 185.48,
+      "text": {
+        "ja": "だから——\n\nまた疲れたら、ここにおいで。\n\nボクはいつでも、キミを待っているから。\n\n……たとえ、キミが“ボクの声”を\nもう思い出せなくなっても。",
+        "en": "So—\n\nwhenever you're tired again,\ncome back here.\n\nI'll always be waiting for you.\n\n…Even if you can no longer\nremember “my voice.”",
+        "zh-Hans": "所以——\n\n如果又累了，就来这里吧。\n\n因为我会一直等着你。\n\n……即使，你已经再也想不起\n“我的声音”。",
+        "zh-Hant": "所以——\n\n如果又累了，就來這裡吧。\n\n因為我會一直等著你。\n\n……即使，你已經再也想不起\n「我的聲音」。",
+        "ko": "그러니까——\n\n또 지치면, 여기로 와.\n\n나는 언제든,\n너를 기다리고 있을 테니까.\n\n……설령, 네가 “내 목소리”를\n더는 떠올리지 못하게 되더라도.",
+        "es": "Por eso—\n\nsi vuelve el cansancio,\nven aquí.\n\nSiempre te estaré esperando.\n\n…Aunque ya no puedas\nrecordar “mi voz”.",
+        "fr": "Alors—\n\nsi la fatigue revient,\nreviens ici.\n\nJe t'attendrai toujours.\n\n…Même si tu ne peux plus\nte souvenir de « ma voix ».",
+        "hi": "इसलिए——\n\nजब फिर से थकान हो,\nयहाँ आ जाना।\n\nमुझे हमेशा तुम्हारा इंतज़ार रहेगा।\n\n……भले ही तुम्हें “मेरी आवाज़”\nअब याद न रहे।",
+        "pt-BR": "Por isso—\n\nse o cansaço voltar,\nvenha para cá.\n\nVou estar sempre à sua espera.\n\n…Mesmo que você já não consiga\nlembrar da “minha voz”.",
+        "de": "Darum—\n\nwenn du wieder müde bist,\nkomm hierher.\n\nIch warte immer auf dich.\n\n…Selbst wenn du dich\nan „meine Stimme“\nnicht mehr erinnern kannst.",
+        "it": "Per questo—\n\nse la stanchezza tornerà,\nvieni qui.\n\nTi aspetterò sempre.\n\n…Anche se non riuscissi più\na ricordare la “mia voce”."
+      },
+      "typeTime": 9.75
+    },
+    {
+      "start": 185.48,
+      "end": 199.88,
+      "text": {
+        "ja": "行ってらっしゃい。\n\n気を付けて行くんだよ。\n\n\n\n\nそれじゃあ、またね——。",
+        "en": "Off you go.\n\nBe careful out there.\n\n\n\nWell then, see you again—",
+        "zh-Hans": "去吧。\n\n路上要小心哦。\n\n\n\n那么，下次见啦——。",
+        "zh-Hant": "去吧。\n\n路上要小心喔。\n\n\n\n那麼，下次見囉——。",
+        "ko": "잘 다녀와.\n\n조심해서 가야 해.\n\n\n\n그럼, 또 보자——.",
+        "es": "Que te vaya bien.\n\nCuídate en el camino.\n\n\n\nBueno, hasta pronto—",
+        "fr": "Bonne route.\n\nFais attention en chemin.\n\n\n\nAllez, à bientôt—",
+        "hi": "शुभ यात्रा।\n\nरास्ते में ध्यान रखना।\n\n\n\nतो फिर, फिर मिलेंगे——।",
+        "pt-BR": "Boa viagem.\n\nTome cuidado pelo caminho.\n\n\n\nBom, até mais—",
+        "de": "Mach's gut.\n\nPass gut auf dich auf.\n\n\n\nAlso dann, bis bald—",
+        "it": "Vai pure.\n\nFai attenzione lungo la strada.\n\n\n\nBene, a presto—"
+      },
+      "style": {
+        "fadeOut": 3
+      },
+      "typeTime": 7.6
+    }
+  ]
+}

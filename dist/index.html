@@ -12,7 +12,7 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="syuP音ゲー">
 <meta name="twitter:description" content="無料で遊べるブラウザリズムゲーム。インストール不要！">
-<meta name="application-version" content="syuP音ゲー Ver.2.3" data-version="full">
+<meta name="application-version" content="syuP音ゲー Ver.2.4" data-version="full">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -36,7 +36,7 @@
     <button type="button" data-action="title-about">ABOUT</button>
   </nav>
   <p id="title-shared" class="title-shared" hidden></p>
-  <p class="title-foot">syuPworks 2026 <span class="version-tag" data-version>Ver.2.3</span></p>
+  <p class="title-foot">syuPworks 2026 <span class="version-tag" data-version>Ver.2.4</span></p>
   <p class="hint"><span class="pc-only" data-i18n="hintTitlePc">↑↓ 選択　ENTER 決定</span><span class="touch-only">TAP TO SELECT</span></p>
   <p class="privacy-note"><span data-i18n="privacyText">同意いただいた場合のみ、アクセス解析に Google アナリティクス（Cookie を使用）でプレイ状況を収集します。名前などの個人情報は送信しません。</span><a href="https://policies.google.com/technologies/partner-sites?hl=ja" target="_blank" rel="noopener noreferrer" data-i18n="privacyLink" data-i18n-link="privacyHref">Google のデータ取り扱い</a><span class="privacy-ask" hidden><button type="button" data-consent="granted" data-i18n="consentYes">許可する</button><button type="button" data-consent="denied" data-i18n="consentNo">許可しない</button></span><span class="privacy-state" hidden><span class="privacy-state-label"></span><button type="button" data-consent="change" data-i18n="consentChange">変更</button></span></p>
 </section>
@@ -44,7 +44,7 @@
 <section id="select-screen" class="screen select-screen" hidden>
   <header class="screen-head">
     <button type="button" class="back" data-action="select-back" aria-label="タイトルへ戻る" data-i18n-aria="backToTitle">‹ TITLE</button>
-    <div class="select-tabs" role="tablist" aria-label="SELECT MUSIC"><button type="button" role="tab" data-action="select-tab" data-select-tab="normal" data-i18n="tabSongs">通常楽曲</button><button type="button" role="tab" data-action="select-tab" data-select-tab="ost">SOUNDTRACK</button></div>
+    <div class="select-tabs" role="tablist" aria-label="SELECT MUSIC"><button type="button" role="tab" data-action="select-tab" data-select-tab="normal" data-i18n="tabSongs">歌</button><button type="button" role="tab" data-action="select-tab" data-select-tab="ost" data-i18n="tabOst">サウンドトラック</button><button type="button" role="tab" data-action="select-tab" data-select-tab="melody" data-i18n="tabMelody" hidden>メロガタリ</button></div>
     <div class="head-tools">
       <div class="lang-switch compact" role="group" aria-label="Language / 言語"><button type="button" data-lang="ja" lang="ja">JA</button><button type="button" data-lang="en" lang="en">EN</button></div>
       <button type="button" class="ghost" data-action="open-options">OPTIONS</button>
@@ -81,7 +81,7 @@
     <span></span>
   </header>
   <div id="options-list" class="options-list"></div>
-  <p class="version-line" data-version="full">syuP音ゲー Ver.2.3</p>
+  <p class="version-line" data-version="full">syuP音ゲー Ver.2.4</p>
   <p class="hint"><span class="pc-only" data-i18n="hintOptionsPc">↑ ↓ 項目　← → 変更　ENTER 実行　ESC 戻る</span><span class="touch-only" data-i18n="hintOptionsTouch">‹ › で変更</span></p>
 </section>
 
@@ -93,9 +93,14 @@
   </header>
   <div class="about-body">
     <section class="about-card about-intro">
-      <h1>syuP<span>音ゲー</span> <small class="version-tag" data-version>Ver.2.3</small></h1>
+      <h1>syuP<span>音ゲー</span> <small class="version-tag" data-version>Ver.2.4</small></h1>
       <p data-i18n="aboutPurpose">syuP音ゲーは、オリジナル楽曲をゲームとして楽しんでもらう為に製作した個人開発の無料webリズムゲームです。</p>
       <p data-i18n="aboutLead">PCはキーボード、スマホはタップで遊べます。</p>
+      <p id="about-facts">全42曲・11言語に対応。ダウンロードやインストールは不要で、ブラウザですぐに遊べます。</p>
+    </section>
+    <section class="about-card about-melogatari">
+      <h2>MELOGATARI <small>Stories Born from Music</small></h2>
+      <p data-i18n="aboutMeloLead">楽曲から生まれた物語を、音楽とともに楽しむコンテンツです。</p>
     </section>
     <section class="about-card about-credits">
       <h2>CREDITS</h2>
@@ -145,7 +150,7 @@
   <header class="screen-head">
     <button type="button" class="back" data-action="bonus-back" aria-label="タイトルへ戻る" data-i18n-aria="backToTitle">‹ TITLE</button>
     <p class="eyebrow">BONUS TRACK</p>
-    <div id="bonus-tabs" class="select-tabs bonus-tabs" role="tablist" aria-label="BONUS TRACK" hidden><button type="button" role="tab" data-action="bonus-tab" data-bonus-tab="normal">ORIGINAL</button><button type="button" role="tab" data-action="bonus-tab" data-bonus-tab="ost">SOUNDTRACK</button></div>
+    <div id="bonus-tabs" class="select-tabs bonus-tabs" role="tablist" aria-label="BONUS TRACK" hidden><button type="button" role="tab" data-action="bonus-tab" data-bonus-tab="normal" data-i18n="tabSongs">歌</button><button type="button" role="tab" data-action="bonus-tab" data-bonus-tab="ost" data-i18n="tabOst">サウンドトラック</button><button type="button" role="tab" data-action="bonus-tab" data-bonus-tab="melody" data-i18n="tabMelody" hidden>メロガタリ</button></div>
   </header>
   <div class="bonus-nav">
     <button type="button" class="carousel-arrow" data-action="bonus-prev" aria-label="前の曲" data-i18n-aria="prevSong">‹</button>
@@ -170,7 +175,7 @@
 <main id="play-screen" class="play-screen" hidden>
   <div id="promo-badge" class="promo-badge" hidden><b>syuPworks</b><span>RHYTHM GAME</span></div>
   <aside class="work-panel">
-    <div class="media-frame"><img id="work-jacket" alt="作品アートワーク" data-i18n-alt="artwork"><canvas id="work-canvas" aria-label="演奏で描かれるジャケット" data-i18n-aria="paintedJacket" hidden></canvas><b id="jacket-fx" class="jacket-fx" aria-hidden="true" hidden></b></div>
+    <div class="media-frame"><img id="work-jacket" alt="作品アートワーク" data-i18n-alt="artwork"><canvas id="work-canvas" aria-label="演奏で描かれるジャケット" data-i18n-aria="paintedJacket" hidden></canvas><b id="jacket-fx" class="jacket-fx" aria-hidden="true" hidden></b><div id="story-jacket" class="story-window" aria-hidden="true"><p><span class="story-typed"></span><span class="story-rest"></span></p></div></div>
     <div class="work-copy">
       <p class="eyebrow">FEATURED WORK</p>
       <h1 id="work-title"></h1>
@@ -194,6 +199,17 @@
     </header>
     <div id="game" class="game">
       <canvas id="board" aria-label="プレイフィールド" data-i18n-aria="playfield"></canvas>
+      <div id="story-lane" class="story-window" aria-hidden="true"><p><span class="story-typed"></span><span class="story-rest"></span></p></div>
+      <div id="story-stage" class="story-stage" hidden><img id="story-stage-jacket" class="story-stage-jacket" alt=""><div id="story-stage-text" class="story-window" aria-live="off"><p><span class="story-typed"></span><span class="story-rest"></span></p></div></div>
+      <div id="story-complete" class="story-complete pause-menu" hidden>
+        <p class="eyebrow">MELOGATARI</p>
+        <h2>STORY COMPLETE</h2>
+        <p id="story-complete-title" class="story-complete-title"></p>
+        <nav class="menu">
+          <button type="button" data-action="story-again">WATCH AGAIN</button>
+          <button type="button" data-action="story-select">SONG SELECT</button>
+        </nav>
+      </div>
       <div id="combo-display" class="combo-display" hidden><b id="combo-number">0</b><span>COMBO</span></div>
       <div id="judgement" class="judgement"><b></b><small></small></div>
       <div id="stage-banner" class="stage-banner" hidden></div>
@@ -282,6 +298,8 @@
 <script src="i18n/pt-br.js"></script>
 <script src="i18n/de.js"></script>
 <script src="i18n/it.js"></script>
+<script src="engine/melody-story.js"></script>
+<script src="engine/sky-garden.js"></script>
 <script src="game.js"></script>
 <script src="analytics.js"></script>
 </body>

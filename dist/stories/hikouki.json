@@ -1,0 +1,360 @@
+{
+  "version": 1,
+  "song": "hikouki",
+  "language": "ja",
+  "cps": 5,
+  "hold": 1.5,
+  "breakCost": 0,
+  "style": {
+    "mode": "window",
+    "place": "center",
+    "opacity": 0.34,
+    "fadeIn": 0.8,
+    "fadeOut": 0.5
+  },
+  "page": {
+    "rows": 12
+  },
+  "scenes": [
+    {
+      "start": 0,
+      "end": 8,
+      "text": {
+        "ja": "飛行機",
+        "en": "Airplane",
+        "zh-Hans": "Airplane",
+        "zh-Hant": "Airplane",
+        "ko": "Airplane",
+        "es": "Airplane",
+        "fr": "Airplane",
+        "hi": "Airplane",
+        "pt-BR": "Airplane",
+        "de": "Airplane",
+        "it": "Airplane"
+      },
+      "title": true,
+      "typeTime": 0,
+      "style": {
+        "mode": "subtitle",
+        "place": "center",
+        "size": 1.8,
+        "fadeIn": 3,
+        "fadeOut": 3
+      }
+    },
+    {
+      "start": 8,
+      "end": 20,
+      "text": {
+        "ja": "僕は、空が飛びたかった。\n\nそれは特別な理由があった\nわけじゃない。\n\nただ、地面にいると嫌な音が\n多すぎたから。",
+        "en": "I wanted to fly in the sky.\n\nIt wasn't that I had\nany special reason.\n\nIt's just that down on the ground,\nthere were too many awful sounds.",
+        "zh-Hans": "我想在天空中飞翔。\n\n并不是因为\n有什么特别的理由。\n\n只是待在地面上，难听的声音\n实在太多了。",
+        "zh-Hant": "我想在天空中飛翔。\n\n並不是因為\n有什麼特別的理由。\n\n只是待在地面上，難聽的聲音\n實在太多了。",
+        "ko": "나는 하늘을 날고 싶었다.\n\n딱히 특별한 이유가\n있었던 건 아니다.\n\n그저, 땅 위에 있으면 싫은 소리가\n너무 많았으니까.",
+        "es": "Yo quería volar por el cielo.\n\nNo es que tuviera\nninguna razón especial.\n\nEs solo que en el suelo había\ndemasiados ruidos horribles.",
+        "fr": "Je voulais voler dans le ciel.\n\nCe n'était pas\npour une raison particulière.\n\nC'est juste qu'au sol, il y avait\ntrop de bruits horribles.",
+        "hi": "मैं आसमान में उड़ना चाहता था।\n\nऐसा नहीं था कि\nउसकी कोई ख़ास वजह थी।\n\nबस, ज़मीन पर\nबुरी आवाज़ें बहुत ज़्यादा थीं।",
+        "pt-BR": "Eu queria voar pelo céu.\n\nNão que houvesse\nalgum motivo especial.\n\nÉ só que, no chão, havia\nbarulhos horríveis demais.",
+        "de": "Ich wollte am Himmel fliegen.\n\nEs gab dafür keinen\nbesonderen Grund.\n\nEs war nur so, dass es am Boden\nzu viele schlimme Geräusche gab.",
+        "it": "Io volevo volare nel cielo.\n\nNon è che ci fosse\nun motivo particolare.\n\nÈ solo che, a terra, c'erano\ntroppi rumori orribili."
+      },
+      "typeTime": 10.5
+    },
+    {
+      "start": 20,
+      "end": 32,
+      "text": {
+        "ja": "怒鳴り声とか、\n\n銃声とか、\n\n爆発とか、\n\n泣き声とか、\n\n\n空の上なら、きっと静かだと\n思ったから。",
+        "en": "Shouting,\n\ngunshots,\n\nexplosions,\n\ncrying,\n\n\nI thought that up in the sky,\nit would surely be quiet.",
+        "zh-Hans": "怒吼声，\n\n枪声，\n\n爆炸声，\n\n哭声，\n\n\n因为我觉得到了天上，\n一定会很安静。",
+        "zh-Hant": "怒吼聲，\n\n槍聲，\n\n爆炸聲，\n\n哭聲，\n\n\n因為我覺得到了天上，\n一定會很安靜。",
+        "ko": "고함 소리라든가,\n\n총소리라든가,\n\n폭발이라든가,\n\n울음소리라든가,\n\n\n하늘 위라면 분명 조용할 거라고\n생각했으니까.",
+        "es": "Gritos,\n\ndisparos,\n\nexplosiones,\n\nllantos,\n\n\ncreía que allá arriba en el cielo\nseguro que habría silencio.",
+        "fr": "Les cris de colère,\n\nles coups de feu,\n\nles explosions,\n\nles pleurs,\n\n\nje pensais que là-haut, dans le ciel,\ntout serait sûrement calme.",
+        "hi": "चिल्लाने की आवाज़ें,\n\nगोलियों की आवाज़ें,\n\nधमाके,\n\nरोने की आवाज़ें,\n\n\nसोचा था, आसमान के ऊपर\nज़रूर ख़ामोशी होगी।",
+        "pt-BR": "Gritos,\n\ntiros,\n\nexplosões,\n\nchoros,\n\n\neu achava que lá no céu\ncom certeza haveria silêncio.",
+        "de": "Geschrei,\n\nSchüsse,\n\nExplosionen,\n\nWeinen,\n\n\nich dachte, dort oben am Himmel\nwäre es bestimmt still.",
+        "it": "Le urla,\n\ngli spari,\n\nle esplosioni,\n\ni pianti,\n\n\npensavo che lassù nel cielo\nci fosse di sicuro silenzio."
+      },
+      "typeTime": 10.5
+    },
+    {
+      "start": 32,
+      "end": 44,
+      "text": {
+        "ja": "もし空を飛べたなら——\n\n\n屋根も、高い木も、境界線も越えて、\n\n\nどこまででも行ける気がした。",
+        "en": "If only I could fly—\n\n\npast roofs, tall trees and borders,\n\n\nI felt I could go anywhere at all.",
+        "zh-Hans": "如果能在天空中飞翔——\n\n\n越过屋顶，越过高树，越过边界线，\n\n\n我觉得哪里都能去。",
+        "zh-Hant": "如果能在天空中飛翔——\n\n\n越過屋頂，越過高樹，越過邊界線，\n\n\n我覺得哪裡都能去。",
+        "ko": "만약 하늘을 날 수 있다면——\n\n\n지붕도, 높은 나무도, 경계선도 넘어서,\n\n\n어디까지든 갈 수 있을 것 같았다.",
+        "es": "Si pudiera volar por el cielo—\n\n\nmás allá de tejados, árboles altos\ny fronteras,\n\n\nsentía que podría llegar\na cualquier parte.",
+        "fr": "Si je pouvais voler dans le ciel—\n\n\nau-delà des toits, des grands arbres,\net même des frontières,\n\n\nje croyais pouvoir aller partout.",
+        "hi": "अगर मैं आसमान में उड़ पाता—\n\n\nछतों, ऊँचे पेड़ों और सरहदों के पार,\n\n\nलगता था, कहीं भी जा सकता हूँ।",
+        "pt-BR": "Se eu pudesse voar pelo céu—\n\n\nalém de telhados, árvores altas\ne fronteiras,\n\n\neu sentia que poderia ir\na qualquer lugar.",
+        "de": "Wenn ich nur fliegen könnte—\n\n\nüber Dächer, hohe Bäume, Grenzen,\n\n\nich glaubte, ich käme überallhin.",
+        "it": "Se potessi volare nel cielo—\n\n\noltre tetti, alberi alti, confini,\n\n\nsentivo di poter andare ovunque."
+      },
+      "typeTime": 10.5
+    },
+    {
+      "start": 44,
+      "end": 56,
+      "text": {
+        "ja": "地図の外にだって行ける。\n\n走らなくても怒られない場所。\n\n誰も撃ってこない場所。\n\n爆風で飛ばされない場所。\n\n悲鳴が聞こえない場所。",
+        "en": "I could even go off the map.\n\nA place where no one yells at you\nfor not running.\n\nA place where no one shoots at you.\n\nA place no blast can blow you away.\n\nA place where you hear no screams.",
+        "zh-Hans": "连地图之外也能去。\n\n不跑也不会挨骂的地方。\n\n没有人会朝你开枪的地方。\n\n不会被爆炸的气浪掀飞的地方。\n\n听不到惨叫的地方。",
+        "zh-Hant": "連地圖之外也能去。\n\n不跑也不會挨罵的地方。\n\n沒有人會朝你開槍的地方。\n\n不會被爆炸的氣浪掀飛的地方。\n\n聽不到慘叫的地方。",
+        "ko": "지도 바깥으로도 갈 수 있다.\n\n뛰지 않아도 혼나지 않는 곳.\n\n아무도 총을 쏘지 않는 곳.\n\n폭발에 휩쓸려 날아가지 않는 곳.\n\n비명이 들리지 않는 곳.",
+        "es": "Podría ir incluso fuera del mapa.\n\nUn lugar donde no te riñen\npor no correr.\n\nUn lugar donde nadie te dispara.\n\nUn lugar donde ninguna explosión\nte lanza por los aires.\n\nUn lugar donde no se oyen gritos.",
+        "fr": "J'irais même au-delà de la carte.\n\nUn endroit où l'on ne te gronde pas\nsi tu ne cours pas.\n\nUn endroit où personne ne tire.\n\nUn endroit où aucune explosion\nne te projette en l'air.\n\nUn endroit où l'on n'entend pas\nde hurlements.",
+        "hi": "नक्शे के बाहर भी जा सकता हूँ।\n\nऐसी जगह, जहाँ न दौड़ो\nतो भी डाँट न पड़े।\n\nऐसी जगह, जहाँ कोई गोली न चलाए।\n\nऐसी जगह, जहाँ धमाके की लहर\nउड़ा न ले जाए।\n\nऐसी जगह, जहाँ चीख़ें सुनाई न दें।",
+        "pt-BR": "Dava para ir até fora do mapa.\n\nUm lugar onde não brigam com você\npor não correr.\n\nUm lugar onde ninguém atira.\n\nUm lugar onde nenhuma explosão\njoga você pelos ares.\n\nUm lugar onde não se ouvem gritos.",
+        "de": "Sogar über die Karte hinaus.\n\nEin Ort, wo keiner schimpft,\nwenn man nicht rennt.\n\nEin Ort, wo niemand schießt.\n\nEin Ort, wo keine Druckwelle\ndich wegschleudert.\n\nEin Ort, wo man keine Schreie hört.",
+        "it": "Potrei uscire perfino dalla mappa.\n\nUn posto dove non ti sgridano\nse non corri.\n\nUn posto dove nessuno ti spara.\n\nUn posto dove nessuna esplosione\nti scaraventa via.\n\nUn posto dove non si sentono urla."
+      },
+      "typeTime": 10.5
+    },
+    {
+      "start": 56,
+      "end": 68,
+      "text": {
+        "ja": "羽が生えてなくてもいい。\n\n飛行機みたいに速くなくてもいい。\n\nゆっくりでいいから、\n\nただ上に、上に行きたかった。",
+        "en": "I didn't need to grow wings.\n\nI didn't need to be fast\nlike an airplane.\n\nSlowly would be fine,\n\nI just wanted to go up, and up.",
+        "zh-Hans": "没有翅膀也没关系。\n\n不像飞机那样快也没关系。\n\n慢一点也没关系，\n\n我只是想往上，再往上。",
+        "zh-Hant": "沒有翅膀也沒關係。\n\n不像飛機那樣快也沒關係。\n\n慢一點也沒關係，\n\n我只是想往上，再往上。",
+        "ko": "날개가 없어도 괜찮아.\n\n비행기처럼 빠르지 않아도 괜찮아.\n\n천천히라도 좋으니까,\n\n그저 위로, 위로 가고 싶었다.",
+        "es": "No hacía falta tener alas.\n\nNo hacía falta ser rápido\ncomo un avión.\n\nAunque fuera despacio,\n\nsolo quería subir, y subir.",
+        "fr": "Pas besoin d'avoir des ailes.\n\nPas besoin d'être rapide\ncomme un avion.\n\nMême lentement, ça m'allait,\n\nje voulais juste monter, et monter.",
+        "hi": "पंख न हों, तो भी चलेगा।\n\nहवाई जहाज़ जितना तेज़ न हो,\nतो भी चलेगा।\n\nधीरे-धीरे ही सही,\n\nबस ऊपर, और ऊपर जाना चाहता था।",
+        "pt-BR": "Não precisava ter asas.\n\nNão precisava ser rápido\ncomo um avião.\n\nPodia ser devagar,\n\neu só queria subir, subir.",
+        "de": "Ich brauchte keine Flügel.\n\nIch musste nicht so schnell sein\nwie ein Flugzeug.\n\nGanz langsam wäre auch gut,\n\nich wollte nur nach oben, hinauf.",
+        "it": "Non servivano le ali.\n\nNon serviva essere veloce\ncome un aereo.\n\nAndava bene anche piano,\n\nvolevo solo salire, ancora più su."
+      },
+      "typeTime": 10.5
+    },
+    {
+      "start": 68,
+      "end": 80,
+      "text": {
+        "ja": "空の上なら、\n\n「次はどこに逃げる」って\n考えなくていい。\n\n「今日は生きてるかな」って\n考えなくていい。\n\nそう思うだけで、\n少しだけ胸が軽くなった。",
+        "en": "Up in the sky,\n\n“Where do I run to next?”\nI wouldn't have to think that.\n\n“Will I still be alive today?”\nI wouldn't have to think that.\n\nJust thinking that,\nmy chest felt a little lighter.",
+        "zh-Hans": "在天空之上，\n\n“下一次该逃到哪里”\n这种事不用再去想。\n\n“今天还能活着吗”\n这种事不用再去想。\n\n光是这么想着，\n胸口就轻松了一点。",
+        "zh-Hant": "在天空之上，\n\n「下一次該逃到哪裡」\n這種事不用再去想。\n\n「今天還能活著嗎」\n這種事不用再去想。\n\n光是這麼想著，\n胸口就輕鬆了一點。",
+        "ko": "하늘 위라면,\n\n“다음엔 어디로 도망치지”라고\n생각하지 않아도 된다.\n\n“오늘은 살아 있을까”라고\n생각하지 않아도 된다.\n\n그렇게 생각하는 것만으로,\n조금은 가슴이 가벼워졌다.",
+        "es": "Allá arriba en el cielo,\n\n“¿Adónde huir ahora?”\nno tendría que pensarlo.\n\n“¿Seguiré vivo hoy?”\nno tendría que pensarlo.\n\nSolo con pensar eso,\nsentía el pecho un poco más ligero.",
+        "fr": "Là-haut, dans le ciel,\n\n« Où fuir la prochaine fois ? »\nje n'aurais plus à y penser.\n\n« Serai-je en vie aujourd'hui ? »\nje n'aurais plus à y penser.\n\nRien que d'y penser,\nj'avais le cœur un peu plus léger.",
+        "hi": "आसमान के ऊपर,\n\n“अगली बार कहाँ भागें”\nये सोचना नहीं पड़ेगा।\n\n“आज ज़िंदा रहूँगा या नहीं”\nये सोचना नहीं पड़ेगा।\n\nबस इतना सोचकर ही,\nसीना थोड़ा हल्का हो जाता था।",
+        "pt-BR": "Lá no céu,\n\n“Para onde fugir da próxima vez?”\neu não precisaria pensar nisso.\n\n“Será que vou estar vivo hoje?”\neu não precisaria pensar nisso.\n\nSó de pensar assim,\nmeu peito ficou um pouco mais leve.",
+        "de": "Dort oben am Himmel,\n\n„Wohin flieht man als Nächstes?“\ndarüber müsste ich nicht nachdenken.\n\n„Überlebe ich den heutigen Tag?“\ndarüber müsste ich nicht nachdenken.\n\nAllein bei dem Gedanken\nwurde mir etwas leichter ums Herz.",
+        "it": "Lassù nel cielo,\n\n“Dove scappare, la prossima volta?”\nnon avrei dovuto pensarci.\n\n“Sarò ancora vivo oggi?”\nnon avrei dovuto pensarci.\n\nSolo a pensarlo,\nmi sentivo un po' più leggero."
+      },
+      "typeTime": 10.5
+    },
+    {
+      "start": 80,
+      "end": 92,
+      "text": {
+        "ja": "たぶん僕は、\n\n本当に空を飛びたかったんじゃない。\n\nこの場所にいない自分を、\n\n頭の中で作っていた\nだけなんだと思う。",
+        "en": "Maybe I\n\ndidn't really want to fly.\n\nA me who wasn't in this place,\n\nI think I was only making him up\ninside my own head.",
+        "zh-Hans": "也许我，\n\n并不是真的想在天空中飞翔。\n\n一个不在这里的自己，\n\n我想，我只是在脑海里\n把他造了出来而已。",
+        "zh-Hant": "也許我，\n\n並不是真的想在天空中飛翔。\n\n一個不在這裡的自己，\n\n我想，我只是在腦海裡\n把他造了出來而已。",
+        "ko": "아마 나는,\n\n정말로 하늘을 날고 싶었던 게 아니다.\n\n이곳에 없는 나 자신을,\n\n머릿속에서 만들어 내고 있었을\n뿐이었던 것 같다.",
+        "es": "Quizá yo,\n\nen realidad, no quería volar.\n\nA un yo que no estaba en este lugar,\n\ncreo que solo lo estaba creando\ndentro de mi cabeza.",
+        "fr": "Peut-être que moi,\n\nje ne voulais pas vraiment voler.\n\nUn moi qui n'était pas ici,\n\nje crois que je ne faisais\nque l'inventer dans ma tête.",
+        "hi": "शायद मैं,\n\nसच में आसमान में उड़ना नहीं चाहता था।\n\nजो यहाँ नहीं है, ऐसे अपने आप को,\n\nमैं बस अपने मन में\nगढ़ रहा था, ऐसा लगता है।",
+        "pt-BR": "Talvez eu\n\nnão quisesse voar de verdade.\n\nUm eu que não estava neste lugar,\n\nacho que eu só o estava criando\ndentro da minha cabeça.",
+        "de": "Vielleicht wollte ich ja\n\ngar nicht wirklich fliegen.\n\nEin Ich, das nicht hier war,\n\ndas habe ich mir wohl nur\nin meinem Kopf erschaffen.",
+        "it": "Forse io\n\nnon volevo davvero volare.\n\nUn me che non era in questo posto,\n\ncredo che lo stessi solo\ncreando nella mia testa."
+      },
+      "typeTime": 10.5
+    },
+    {
+      "start": 92,
+      "end": 104,
+      "text": {
+        "ja": "でも、それでよかった。\n\n目を閉じると、\n\n爆音は風の音に変わって、\n\n銃声は遠くで鳴る雷みたいになって、\n\n僕は一瞬だけ、\n\n自由になれた。",
+        "en": "But that was all right.\n\nWhen I closed my eyes,\n\nthe blasts became the sound of wind,\n\nthe gunfire became like thunder\nrumbling far away,\n\nand for just a moment,\n\nI could be free.",
+        "zh-Hans": "但是，那样就够了。\n\n闭上眼睛，\n\n爆炸声就变成了风声，\n\n枪声就像远处响起的雷声，\n\n我在那一瞬间，\n\n获得了自由。",
+        "zh-Hant": "但是，那樣就夠了。\n\n閉上眼睛，\n\n爆炸聲就變成了風聲，\n\n槍聲就像遠處響起的雷聲，\n\n我在那一瞬間，\n\n獲得了自由。",
+        "ko": "그래도, 그걸로 괜찮았다.\n\n눈을 감으면,\n\n폭음은 바람 소리로 바뀌고,\n\n총소리는 멀리서 울리는\n천둥처럼 되어서,\n\n나는 한순간만,\n\n자유로워질 수 있었다.",
+        "es": "Pero eso estaba bien.\n\nAl cerrar los ojos,\n\nel estruendo sonaba como el viento,\n\nlos disparos, en truenos\nque retumbaban a lo lejos,\n\ny yo, solo por un instante,\n\npodía ser libre.",
+        "fr": "Mais ça me suffisait.\n\nQuand je fermais les yeux,\n\nle fracas devenait le bruit du vent,\n\nles coups de feu, un tonnerre\ngrondant au loin,\n\net pour un instant seulement,\n\nj'étais libre.",
+        "hi": "पर, वही काफ़ी था।\n\nआँखें बंद करता,\n\nतो धमाके हवा की आवाज़ बन जाते,\n\nगोलियों की आवाज़\nदूर गरजते बादलों जैसी हो जाती,\n\nऔर मैं बस एक पल के लिए,\n\nआज़ाद हो पाता था।",
+        "pt-BR": "Mas estava tudo bem assim.\n\nQuando eu fechava os olhos,\n\no estrondo virava o som do vento,\n\nos tiros viravam trovões\necoando ao longe,\n\ne eu, só por um instante,\n\nconseguia ser livre.",
+        "de": "Aber das war gut so.\n\nWenn ich die Augen schloss,\n\nwurde das Dröhnen zu Windrauschen,\n\ndie Schüsse wurden wie Donner,\nder in der Ferne grollt,\n\nund für einen Augenblick\n\nkonnte ich frei sein.",
+        "it": "Ma andava bene così.\n\nChiudendo gli occhi,\n\nil boato diventava rumore di vento,\n\ngli spari, come tuoni\nche rimbombano lontano,\n\ne io, per un solo istante,\n\nriuscivo a essere libero."
+      },
+      "typeTime": 10.5
+    },
+    {
+      "start": 104,
+      "end": 116,
+      "text": {
+        "ja": "耳の奥で、\n遠く砲撃の残響がまだ震えている。\n\n胸には熱いものが流れていて、\n触らなくても分かる。\n\n\n——もう、歩けないんだって。",
+        "en": "Deep in my ears,\nthe echo of distant shelling\nstill trembles.\n\nSomething hot runs down my chest,\nI can tell without touching it.\n\n\n—that I can't walk anymore.",
+        "zh-Hans": "耳朵深处，\n远方炮击的回响还在颤动。\n\n胸口有滚烫的东西在流淌，\n不用摸也知道。\n\n\n——我已经，走不动了。",
+        "zh-Hant": "耳朵深處，\n遠方砲擊的回響還在顫動。\n\n胸口有滾燙的東西在流淌，\n不用摸也知道。\n\n\n——我已經，走不動了。",
+        "ko": "귀 깊은 곳에서,\n멀리 포격의 잔향이 아직 떨리고 있다.\n\n가슴에는 뜨거운 것이 흐르고 있어서,\n만지지 않아도 안다.\n\n\n——이제, 걸을 수 없다는 걸.",
+        "es": "En lo hondo de mis oídos,\naún tiembla el eco\nde los bombardeos lejanos.\n\nAlgo caliente corre por mi pecho,\nlo sé sin necesidad de tocarlo.\n\n\n—que ya no puedo caminar.",
+        "fr": "Au fond de mes oreilles,\nl'écho des bombardements lointains\ntremble encore.\n\nQuelque chose de chaud coule\nsur ma poitrine,\nje le sais sans même y toucher.\n\n\n—je ne peux plus marcher.",
+        "hi": "कानों की गहराई में,\nदूर की गोलाबारी की गूँज\nअब भी काँप रही है।\n\nसीने पर कुछ गर्म बह रहा है,\nछुए बिना भी पता है।\n\n\n—कि अब मैं चल नहीं सकता।",
+        "pt-BR": "No fundo dos meus ouvidos,\no eco do bombardeio distante\nainda treme.\n\nAlgo quente escorre pelo meu peito,\nsei disso sem precisar tocar.\n\n\n—que eu já não consigo andar.",
+        "de": "Tief in meinen Ohren\nzittert noch der Nachhall\ndes fernen Beschusses.\n\nEtwas Heißes fließt\nüber meine Brust,\nich weiß es, ohne hinzufassen.\n\n\n—dass ich nicht mehr gehen kann.",
+        "it": "In fondo alle orecchie\ntrema ancora l'eco\ndei bombardamenti lontani.\n\nQualcosa di caldo\nmi scorre sul petto,\nlo so anche senza toccarlo.\n\n\n—che non posso più camminare."
+      },
+      "typeTime": 10.5
+    },
+    {
+      "start": 116,
+      "end": 128,
+      "text": {
+        "ja": "倒れ込んだ地面は\n冷たいはずなのに、\n\nそれすら\nよく分からなくなってきている。\n\n土の匂いと、\n焦げた金属と、\n血の味。\n\nそれだけがやけに鮮明で、\n嫌になる。",
+        "en": "The ground I collapsed onto\nshould be cold,\n\nbut even that\nI can barely tell anymore.\n\nThe smell of dirt,\nscorched metal,\nthe taste of blood.\n\nOnly those are strangely vivid,\nand I hate it.",
+        "zh-Hans": "我倒下时贴着的地面\n明明应该是冰冷的，\n\n可连这一点\n也渐渐分辨不清了。\n\n泥土的气味，\n烧焦的金属，\n血的味道。\n\n只有这些格外清晰，\n让人厌烦。",
+        "zh-Hant": "我倒下時貼著的地面\n明明應該是冰冷的，\n\n可連這一點\n也漸漸分辨不清了。\n\n泥土的氣味，\n燒焦的金屬，\n血的味道。\n\n只有這些格外清晰，\n讓人厭煩。",
+        "ko": "쓰러진 땅바닥은\n차가울 텐데,\n\n그것조차\n잘 모르게 되어 가고 있다.\n\n흙 냄새와,\n그을린 금속과,\n피 맛.\n\n그것만이 유난히 선명해서,\n싫어진다.",
+        "es": "El suelo donde caí\ndebería estar frío,\n\npero hasta eso\nya casi no lo distingo.\n\nEl olor a tierra,\nel metal quemado,\nel sabor a sangre.\n\nSolo eso es extrañamente nítido,\ny lo detesto.",
+        "fr": "Le sol où je me suis effondré\ndevrait être froid,\n\nmais même ça,\nje ne le sens presque plus.\n\nL'odeur de la terre,\nle métal brûlé,\nle goût du sang.\n\nSeul cela est étrangement net,\net ça me répugne.",
+        "hi": "जिस ज़मीन पर गिरा हूँ,\nवो ठंडी होनी चाहिए,\n\nपर वो भी\nअब ठीक से समझ नहीं आ रहा।\n\nमिट्टी की गंध,\nजली हुई धातु,\nऔर ख़ून का स्वाद।\n\nबस यही अजीब तरह से साफ़ है,\nऔर बुरा लगता है।",
+        "pt-BR": "O chão onde eu caí\ndeveria estar frio,\n\nmas até isso\njá não consigo mais distinguir.\n\nO cheiro de terra,\no metal queimado,\no gosto de sangue.\n\nSó isso está estranhamente nítido,\ne me dá nojo.",
+        "de": "Der Boden, auf den ich gefallen bin,\nmüsste eigentlich kalt sein,\n\ndoch selbst das\nspüre ich kaum noch.\n\nDer Geruch von Erde,\nverbranntes Metall,\nder Geschmack von Blut.\n\nNur das ist seltsam deutlich,\nund es widert mich an.",
+        "it": "Il terreno su cui sono crollato\ndovrebbe essere freddo,\n\nma ormai anche questo\nnon riesco più a capirlo bene.\n\nL'odore della terra,\nil metallo bruciato,\nil sapore del sangue.\n\nSolo questo è stranamente nitido,\ne mi disgusta."
+      },
+      "typeTime": 10.5
+    },
+    {
+      "start": 128,
+      "end": 140,
+      "text": {
+        "ja": "でも、視界だけは澄んでいた。\n\n雲ひとつない空。\n\n果てしなく広がって、\n誰の色にも染まっていない。\n\nまるでこの世界の残酷さなんて、\n最初から存在しなかったみたいに。",
+        "en": "But my sight alone was clear.\n\nA sky without a single cloud.\n\nStretching on forever,\nnot stained by anyone's color.\n\nAs if the cruelty of this world\nhad never been there from the start.",
+        "zh-Hans": "但是，只有视野是清澈的。\n\n万里无云的天空。\n\n无边无际地延伸开去，\n没有被任何人的颜色所沾染。\n\n仿佛这个世界的残酷，\n从一开始就不曾存在过。",
+        "zh-Hant": "但是，只有視野是清澈的。\n\n萬里無雲的天空。\n\n無邊無際地延伸開去，\n沒有被任何人的顏色所沾染。\n\n彷彿這個世界的殘酷，\n從一開始就不曾存在過。",
+        "ko": "그래도, 시야만은 맑았다.\n\n구름 한 점 없는 하늘.\n\n끝없이 펼쳐져서,\n누구의 색으로도 물들지 않았다.\n\n마치 이 세상의 잔혹함 따위,\n처음부터 존재하지 않았던 것처럼.",
+        "es": "Pero mi vista, al menos, era clara.\n\nUn cielo sin una sola nube.\n\nSe extendía sin fin,\nsin teñirse del color de nadie.\n\nComo si la crueldad de este mundo\nno hubiera existido jamás.",
+        "fr": "Mais ma vue, elle, restait claire.\n\nUn ciel sans le moindre nuage.\n\nIl s'étendait à l'infini,\nque nul n'avait teint de sa couleur.\n\nComme si la cruauté de ce monde\nn'avait jamais existé.",
+        "hi": "पर, सिर्फ़ नज़र साफ़ थी।\n\nएक भी बादल के बिना आसमान।\n\nअनंत तक फैला हुआ,\nकिसी के रंग में नहीं रंगा हुआ।\n\nमानो इस दुनिया की क्रूरता,\nशुरू से कभी थी ही नहीं।",
+        "pt-BR": "Mas só a minha vista estava clara.\n\nUm céu sem uma única nuvem.\n\nEstendendo-se sem fim,\nsem tingir-se da cor de ninguém.\n\nComo se a crueldade deste mundo\nnunca tivesse existido.",
+        "de": "Doch nur mein Blick war noch klar.\n\nEin Himmel ohne eine einzige Wolke.\n\nEndlos weit ausgebreitet,\nvon niemandes Farbe berührt.\n\nAls hätte die Grausamkeit der Welt\nvon Anfang an nie existiert.",
+        "it": "Ma la vista, almeno, era limpida.\n\nUn cielo senza una sola nuvola.\n\nSi stendeva all'infinito,\nnon tinto del colore di nessuno.\n\nCome se la crudeltà di questo mondo\nnon fosse mai esistita."
+      },
+      "typeTime": 10.5
+    },
+    {
+      "start": 140,
+      "end": 152,
+      "text": {
+        "ja": "僕は思わず笑った。\n\n\n苦しくて、\n\n情けなくて、\n\n何もできなくて、\n\n\nでも少しだけ面白くて。",
+        "en": "I couldn't help but laugh.\n\n\nIt hurt,\n\nI was pathetic,\n\nI couldn't do a thing,\n\n\nand yet it was a little funny.",
+        "zh-Hans": "我忍不住笑了。\n\n\n很痛苦，\n\n很窝囊，\n\n什么也做不到，\n\n\n却又有那么一点点好笑。",
+        "zh-Hant": "我忍不住笑了。\n\n\n很痛苦，\n\n很窩囊，\n\n什麼也做不到，\n\n\n卻又有那麼一點點好笑。",
+        "ko": "나는 나도 모르게 웃었다.\n\n\n괴롭고,\n\n한심하고,\n\n아무것도 할 수 없어서,\n\n\n그래도 조금은 우스워서.",
+        "es": "Sin querer, me reí.\n\n\nMe dolía,\n\nme sentía patético,\n\nno podía hacer nada,\n\n\npero me hacía un poco de gracia.",
+        "fr": "Malgré moi, j'ai ri.\n\n\nJ'avais mal,\n\nj'étais pitoyable,\n\nje ne pouvais rien faire,\n\n\net pourtant, c'était un peu drôle.",
+        "hi": "मैं अनायास हँस पड़ा।\n\n\nदर्द हो रहा था,\n\nख़ुद पर शर्म आ रही थी,\n\nकुछ भी नहीं कर पा रहा था,\n\n\nफिर भी, थोड़ा-सा मज़ेदार लग रहा था।",
+        "pt-BR": "Sem querer, eu ri.\n\n\nDoía,\n\neu me sentia patético,\n\nnão conseguia fazer nada,\n\n\nmas era um pouco engraçado.",
+        "de": "Ich musste unwillkürlich lachen.\n\n\nEs tat weh,\n\nich war erbärmlich,\n\nich konnte nichts tun,\n\n\ndoch es war auch ein wenig komisch.",
+        "it": "Senza volerlo, ho riso.\n\n\nFaceva male,\n\nero patetico,\n\nnon potevo fare niente,\n\n\neppure era un po' buffo."
+      },
+      "typeTime": 10.5
+    },
+    {
+      "start": 152,
+      "end": 164,
+      "text": {
+        "ja": "もし、あの空を飛べたのなら——\n\n\nこの戦争なんて、\n越えていけるんだろうか。\n\n誰も泣かない場所へ\n行けるんだろうか。\n\n弾も爆音も知らない世界へ\n行けるんだろうか。",
+        "en": "If I could fly through that sky—\n\n\ncould I get past\nthis war?\n\nCould I reach\na place where no one cries?\n\nCould I reach a world\nthat knows no bullets or blasts?",
+        "zh-Hans": "如果，能在那片天空中飞翔的话——\n\n\n这场战争，\n能不能越过去呢。\n\n能不能去到\n没有人哭泣的地方呢。\n\n能不能去到\n没有子弹和爆炸声的世界呢。",
+        "zh-Hant": "如果，能在那片天空中飛翔的話——\n\n\n這場戰爭，\n能不能越過去呢。\n\n能不能去到\n沒有人哭泣的地方呢。\n\n能不能去到\n沒有子彈和爆炸聲的世界呢。",
+        "ko": "만약, 저 하늘을 날 수 있었다면——\n\n\n이 전쟁 따위,\n넘어갈 수 있을까.\n\n아무도 울지 않는 곳으로\n갈 수 있을까.\n\n총알도 폭음도 모르는 세상으로\n갈 수 있을까.",
+        "es": "Si pudiera volar por aquel cielo—\n\n\n¿podría dejar atrás\nesta guerra?\n\n¿Podría llegar\na un lugar donde nadie llora?\n\n¿Podría llegar a un mundo\nsin balas ni explosiones?",
+        "fr": "Si je pouvais voler dans ce ciel-là—\n\n\npourrais-je dépasser\ncette guerre ?\n\nPourrais-je aller\nlà où personne ne pleure ?\n\nPourrais-je aller dans un monde\nsans balles ni explosions ?",
+        "hi": "अगर, उस आसमान में उड़ पाता—\n\n\nतो क्या इस जंग को\nपार कर पाता?\n\nक्या ऐसी जगह\nजा पाता, जहाँ कोई न रोए?\n\nक्या ऐसी दुनिया में जा पाता,\nजो गोलियों और धमाकों को न जाने?",
+        "pt-BR": "Se eu pudesse voar por aquele céu—\n\n\nserá que eu conseguiria superar\nesta guerra?\n\nSerá que eu conseguiria ir\npara um lugar onde ninguém chora?\n\nSerá que eu chegaria a um mundo\nsem balas nem explosões?",
+        "de": "Könnte ich an jenem Himmel fliegen—\n\n\nkäme ich dann über\ndiesen Krieg hinweg?\n\nKäme ich dann\nan einen Ort, wo niemand weint?\n\nKäme ich in eine Welt,\ndie keine Kugeln, kein Dröhnen kennt?",
+        "it": "Se potessi volare in quel cielo—\n\n\nriuscirei a superare\nquesta guerra?\n\nRiuscirei ad andare\ndove nessuno piange?\n\nRiuscirei ad andare in un mondo\nsenza proiettili né esplosioni?"
+      },
+      "typeTime": 10.5
+    },
+    {
+      "start": 164,
+      "end": 176,
+      "text": {
+        "ja": "そんな空を飛べたら、\n\n\nきっと気持ちいいんだろうなぁ。\n\n\nそんな空を飛べたら、\n\n\nきっと嬉しいんだろうなぁ。",
+        "en": "If I could fly in a sky like that,\n\n\nI bet it would feel so good.\n\n\nIf I could fly in a sky like that,\n\n\nI bet it would make me so happy.",
+        "zh-Hans": "要是能在那样的天空中飞翔，\n\n\n一定会很舒服吧。\n\n\n要是能在那样的天空中飞翔，\n\n\n一定会很开心吧。",
+        "zh-Hant": "要是能在那樣的天空中飛翔，\n\n\n一定會很舒服吧。\n\n\n要是能在那樣的天空中飛翔，\n\n\n一定會很開心吧。",
+        "ko": "그런 하늘을 날 수 있다면,\n\n\n분명 기분 좋겠지.\n\n\n그런 하늘을 날 수 있다면,\n\n\n분명 기쁘겠지.",
+        "es": "Si pudiera volar por un cielo así,\n\n\nseguro que se sentiría tan bien.\n\n\nSi pudiera volar por un cielo así,\n\n\nseguro que sería tan feliz.",
+        "fr": "Si je volais dans un ciel pareil,\n\n\nce serait sûrement si agréable.\n\n\nSi je volais dans un ciel pareil,\n\n\nje serais sûrement si heureux.",
+        "hi": "अगर ऐसे आसमान में उड़ पाता,\n\n\nतो ज़रूर बहुत अच्छा लगता।\n\n\nअगर ऐसे आसमान में उड़ पाता,\n\n\nतो ज़रूर बहुत ख़ुशी होती।",
+        "pt-BR": "Se eu voasse por um céu assim,\n\n\ncom certeza seria tão bom.\n\n\nSe eu voasse por um céu assim,\n\n\ncom certeza eu ficaria tão feliz.",
+        "de": "Wenn ich so am Himmel fliegen könnte,\n\n\nfühlte es sich bestimmt so gut an.\n\n\nWenn ich so am Himmel fliegen könnte,\n\n\nwäre ich bestimmt so glücklich.",
+        "it": "Se potessi volare in un cielo così,\n\n\nmi sentirei di sicuro così bene.\n\n\nSe potessi volare in un cielo così,\n\n\nsarei di sicuro così felice."
+      },
+      "typeTime": 10.5
+    },
+    {
+      "start": 176,
+      "end": 188,
+      "text": {
+        "ja": "…そう思った瞬間、\n\n\n空の青が少しだけ滲んで見えた。\n\n\n僕の代わりに飛行機がひとつ、\n\n\n遠くを横切っていった。",
+        "en": "…The moment I thought that,\n\n\nthe blue of the sky seemed\nto blur, just a little.\n\n\nIn my place, a single airplane\n\n\nflew across, far in the distance.",
+        "zh-Hans": "……就在这么想的瞬间，\n\n\n天空的蓝色看起来微微模糊了。\n\n\n一架飞机代替我，\n\n\n从远处横穿而过。",
+        "zh-Hant": "……就在這麼想的瞬間，\n\n\n天空的藍色看起來微微模糊了。\n\n\n一架飛機代替我，\n\n\n從遠處橫越而過。",
+        "ko": "…그렇게 생각한 순간,\n\n\n하늘의 파란색이 조금 번져 보였다.\n\n\n나 대신 비행기 하나가,\n\n\n멀리 가로질러 갔다.",
+        "es": "…Justo cuando lo pensé,\n\n\nel azul del cielo pareció\ndesdibujarse un poco.\n\n\nEn mi lugar, un avión\n\n\ncruzó a lo lejos.",
+        "fr": "…Au moment où je l'ai pensé,\n\n\nle bleu du ciel m'a paru\nse brouiller un peu.\n\n\nÀ ma place, un avion\n\n\na traversé le ciel, au loin.",
+        "hi": "…यह सोचते ही,\n\n\nआसमान का नीला रंग\nथोड़ा धुँधला-सा दिखा।\n\n\nमेरी जगह, एक हवाई जहाज़\n\n\nदूर से होकर गुज़र गया।",
+        "pt-BR": "…No instante em que pensei isso,\n\n\no azul do céu pareceu\nborrar um pouquinho.\n\n\nNo meu lugar, um avião\n\n\ncruzou o céu lá longe.",
+        "de": "…In dem Moment, als ich das dachte,\n\n\nverschwamm das Blau des Himmels\nein klein wenig.\n\n\nAn meiner Stelle zog ein Flugzeug\n\n\nin der Ferne vorüber.",
+        "it": "…Nell'istante in cui l'ho pensato,\n\n\nl'azzurro del cielo mi è sembrato\nsfumare appena.\n\n\nAl mio posto, un aereo\n\n\nha attraversato il cielo, lontano."
+      },
+      "typeTime": 10.5
+    },
+    {
+      "start": 188,
+      "end": 200,
+      "text": {
+        "ja": "それはまるで、\n\n\n僕がなれなかった未来を、\n\n\n静かに運んでいくみたいだった。",
+        "en": "It was just as if\n\n\nthe future I could never become\n\n\nwas being carried quietly away.",
+        "zh-Hans": "那简直就像是，\n\n\n把我没能成为的未来，\n\n\n静静地运走了一样。",
+        "zh-Hant": "那簡直就像是，\n\n\n把我沒能成為的未來，\n\n\n靜靜地運走了一樣。",
+        "ko": "그것은 마치,\n\n\n내가 되지 못한 미래를,\n\n\n조용히 실어 가는 것 같았다.",
+        "es": "Era como si\n\n\nse llevara en silencio\n\n\nel futuro que yo nunca pude ser.",
+        "fr": "C'était comme s'il\n\n\nemportait en silence\n\n\nl'avenir que je n'ai pu devenir.",
+        "hi": "वह मानो,\n\n\nउस भविष्य को, जो मैं बन न सका,\n\n\nचुपचाप ले जा रहा था।",
+        "pt-BR": "Era como se\n\n\nlevasse embora em silêncio\n\n\no futuro que eu não pude ser.",
+        "de": "Es war, als trüge es\n\n\ndie Zukunft,\ndie ich nicht sein konnte,\n\n\nleise mit sich fort.",
+        "it": "Era proprio come se\n\n\nportasse via in silenzio\n\n\nil futuro che non ho potuto essere."
+      },
+      "typeTime": 7
+    },
+    {
+      "start": 202.34,
+      "end": 208.48,
+      "text": {
+        "ja": "© syuPworks",
+        "en": "© syuPworks",
+        "zh-Hans": "© syuPworks",
+        "zh-Hant": "© syuPworks",
+        "ko": "© syuPworks",
+        "es": "© syuPworks",
+        "fr": "© syuPworks",
+        "hi": "© syuPworks",
+        "pt-BR": "© syuPworks",
+        "de": "© syuPworks",
+        "it": "© syuPworks"
+      },
+      "title": true,
+      "typeTime": 0,
+      "style": {
+        "mode": "subtitle",
+        "place": "center",
+        "size": 1.8,
+        "fadeIn": 0.12,
+        "fadeOut": 0.01
+      }
+    }
+  ]
+}
