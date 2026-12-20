@@ -12,13 +12,41 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="syuP音ゲー">
 <meta name="twitter:description" content="無料で遊べるブラウザリズムゲーム。インストール不要！">
-<meta name="application-version" content="syuP音ゲー Ver.2.5.7" data-version="full">
+<meta name="application-version" content="syuP音ゲー Ver.2.6" data-version="full">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <div id="ambient" class="ambient" aria-hidden="true"><img id="ambient-image" alt=""><img id="ambient-a" class="sharp" alt=""><img id="ambient-b" class="sharp" alt=""></div>
 <div id="syup-badge" class="syup-badge" hidden>syuP MODE</div>
+
+<div id="syupiko-layer" class="syupiko-layer" hidden>
+  <div class="syupiko-stage">
+    <img id="syupiko-img" class="syupiko-img" alt="しゅぴこ" draggable="false">
+    <div id="syupiko-bubble" class="syupiko-bubble" aria-live="polite"><p id="syupiko-text"></p><p id="syupiko-tap" class="syupiko-tap" hidden></p></div>
+  </div>
+  <button type="button" id="syupiko-skip" class="syupiko-skip" hidden>SKIP <i aria-hidden="true">▶▶</i></button>
+  
+  <div id="item-get" class="item-get" hidden aria-live="polite">
+    <div class="item-get-veil"></div>
+    <div id="item-get-deco" class="item-get-deco" aria-hidden="true"></div>
+    <div class="item-get-stage" aria-hidden="true">
+      <div class="item-get-glow"></div>
+      <div class="item-get-rays"></div>
+      <div id="item-get-gather" class="item-get-gather"></div>
+      <div class="item-get-ring"></div><div class="item-get-ring r2"></div><div class="item-get-ring r3"></div>
+      <div class="item-get-coin"><div class="item-get-face"><div class="item-get-back"></div><img id="item-get-img" alt="" draggable="false"><div class="item-get-shine"></div></div></div>
+      <div class="item-get-flash"></div>
+      <div id="item-get-burst" class="item-get-burst"></div>
+    </div>
+    <div class="item-get-text">
+      <p class="item-get-head">SPECIAL ITEM GET!</p>
+      <p id="item-get-name" class="item-get-name"></p>
+      <p id="item-get-msg" class="item-get-msg"></p>
+      <p id="item-get-next" class="item-get-next"></p>
+    </div>
+  </div>
+</div>
 
 <section id="intro-screen" class="screen intro-screen" hidden>
   <img src="backgrounds/syupworks-logo.png" alt="syuPworks">
@@ -32,11 +60,12 @@
   <nav class="menu title-menu" aria-label="タイトルメニュー" data-i18n-aria="titleMenu">
     <button type="button" data-action="title-start">START</button>
     <button type="button" data-action="title-bonus" id="title-bonus" hidden>BONUS TRACK</button>
+    <button type="button" data-action="title-item" id="title-item" hidden>ITEM</button>
     <button type="button" data-action="title-options">OPTIONS</button>
     <button type="button" data-action="title-about">ABOUT</button>
   </nav>
   <p id="title-shared" class="title-shared" hidden></p>
-  <p class="title-foot">syuPworks 2026 <span class="version-tag" data-version>Ver.2.5.7</span></p>
+  <p class="title-foot">syuPworks 2026 <span class="version-tag" data-version>Ver.2.6</span></p>
   <p class="hint"><span class="pc-only" data-i18n="hintTitlePc">↑↓ 選択　ENTER 決定</span><span class="touch-only">TAP TO SELECT</span></p>
   <p class="privacy-note"><span data-i18n="privacyText">同意いただいた場合のみ、アクセス解析に Google アナリティクス（Cookie を使用）でプレイ状況を収集します。名前などの個人情報は送信しません。</span><a href="https://policies.google.com/technologies/partner-sites?hl=ja" target="_blank" rel="noopener noreferrer" data-i18n="privacyLink" data-i18n-link="privacyHref">Google のデータ取り扱い</a><span class="privacy-ask" hidden><button type="button" data-consent="granted" data-i18n="consentYes">許可する</button><button type="button" data-consent="denied" data-i18n="consentNo">許可しない</button></span><span class="privacy-state" hidden><span class="privacy-state-label"></span><button type="button" data-consent="change" data-i18n="consentChange">変更</button></span></p>
 </section>
@@ -81,7 +110,7 @@
     <span></span>
   </header>
   <div id="options-list" class="options-list"></div>
-  <p class="version-line" data-version="full">syuP音ゲー Ver.2.5.7</p>
+  <p class="version-line" data-version="full">syuP音ゲー Ver.2.6</p>
   <p class="hint"><span class="pc-only" data-i18n="hintOptionsPc">↑ ↓ 項目　← → 変更　ENTER 実行　ESC 戻る</span><span class="touch-only" data-i18n="hintOptionsTouch">‹ › で変更</span></p>
 </section>
 
@@ -93,7 +122,7 @@
   </header>
   <div class="about-body">
     <section class="about-card about-intro">
-      <h1>syuP<span>音ゲー</span> <small class="version-tag" data-version>Ver.2.5.7</small></h1>
+      <h1>syuP<span>音ゲー</span> <small class="version-tag" data-version>Ver.2.6</small></h1>
       <p data-i18n="aboutPurpose">syuP音ゲーは、オリジナル楽曲をゲームとして楽しんでもらう為に製作した個人開発の無料webリズムゲームです。</p>
       <p data-i18n="aboutLead">PCはキーボード、スマホはタップで遊べます。</p>
       <p id="about-facts">全42曲・11言語に対応。ダウンロードやインストールは不要で、ブラウザですぐに遊べます。</p>
@@ -127,6 +156,28 @@
     </section>
   </div>
   <p class="hint"><span class="pc-only" data-i18n="hintAboutPc">↑ ↓ スクロール　ESC 戻る</span><span class="touch-only" data-i18n="hintAboutTouch">外部リンクは新しいタブで開きます</span></p>
+</section>
+
+
+<section id="item-screen" class="screen item-screen" hidden>
+  <header class="screen-head">
+    <button type="button" class="back" data-action="item-back" aria-label="タイトルへ戻る" data-i18n-aria="backToTitle">‹ TITLE</button>
+    <p class="eyebrow">ITEM</p>
+    <span></span>
+  </header>
+  <div class="item-body">
+    <div id="item-list" class="item-list" role="listbox" aria-label="ITEM"></div>
+    <article id="item-detail" class="item-detail" aria-live="polite">
+      <div class="item-detail-art"><img id="item-detail-img" alt="" draggable="false"></div>
+      <div class="item-detail-info">
+        <p id="item-detail-kind" class="item-kind"></p>
+        <h2 id="item-detail-name"></h2>
+        <dl><dt data-i18n="itemOwned">所持数</dt><dd id="item-detail-count"></dd><dt data-i18n="itemObtained">取得日</dt><dd id="item-detail-date"></dd></dl>
+        <p id="item-detail-desc" class="item-desc"></p>
+      </div>
+    </article>
+  </div>
+  <p class="hint"><span class="pc-only" data-i18n="itemHintPc">↑ ↓ 選択　ESC 戻る</span><span class="touch-only">TAP TO SELECT</span></p>
 </section>
 
 <section id="calibrate-screen" class="screen calibrate-screen" hidden>
@@ -305,6 +356,7 @@
 <script src="i18n/vi.js"></script>
 <script src="i18n/uk.js"></script>
 <script src="i18n/nl.js"></script>
+<script src="i18n/th.js"></script>
 <script src="engine/melody-story.js"></script>
 <script src="engine/sky-garden.js"></script>
 <script src="game.js"></script>
