@@ -12,7 +12,7 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="syuP音ゲー">
 <meta name="twitter:description" content="無料で遊べるブラウザリズムゲーム。インストール不要！">
-<meta name="application-version" content="syuP音ゲー Ver.2.5.8" data-version="full">
+<meta name="application-version" content="syuP音ゲー Ver.2.6" data-version="full">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -20,6 +20,12 @@
 <div id="ambient" class="ambient" aria-hidden="true"><img id="ambient-image" alt=""><img id="ambient-a" class="sharp" alt=""><img id="ambient-b" class="sharp" alt=""></div>
 <div id="syup-badge" class="syup-badge" hidden>syuP MODE</div>
 
+
+<div id="school-coach" class="school-coach" hidden>
+  <img id="school-coach-img" alt="" draggable="false">
+  <div id="school-coach-bubble" class="school-coach-bubble" data-wrap=""><p id="school-coach-text"></p></div>
+  <nav class="school-coach-actions"><button type="button" id="school-coach-replay" data-action="school-coach-replay"></button><button type="button" id="school-coach-next" class="primary" data-action="school-coach-next"></button></nav>
+</div>
 <div id="syupiko-layer" class="syupiko-layer" hidden>
   <div class="syupiko-stage">
     <img id="syupiko-img" class="syupiko-img" alt="しゅぴこ" draggable="false">
@@ -43,6 +49,7 @@
       <p class="item-get-head">SPECIAL ITEM GET!</p>
       <p id="item-get-name" class="item-get-name"></p>
       <p id="item-get-msg" class="item-get-msg"></p>
+      <p id="item-get-line" class="item-get-line" data-wrap="" hidden></p>
       <p id="item-get-next" class="item-get-next"></p>
     </div>
   </div>
@@ -63,9 +70,11 @@
     <button type="button" data-action="title-item" id="title-item" hidden>ITEM</button>
     <button type="button" data-action="title-options">OPTIONS</button>
     <button type="button" data-action="title-about">ABOUT</button>
+    
+    <button type="button" data-action="title-school" id="title-school" data-i18n="schoolName">しゅぴこの音ゲー教室</button>
   </nav>
   <p id="title-shared" class="title-shared" hidden></p>
-  <p class="title-foot">syuPworks 2026 <span class="version-tag" data-version>Ver.2.5.8</span></p>
+  <p class="title-foot">syuPworks 2026 <span class="version-tag" data-version>Ver.2.6</span></p>
   <p class="hint"><span class="pc-only" data-i18n="hintTitlePc">↑↓ 選択　ENTER 決定</span><span class="touch-only">TAP TO SELECT</span></p>
   <p class="privacy-note"><span data-i18n="privacyText">同意いただいた場合のみ、アクセス解析に Google アナリティクス（Cookie を使用）でプレイ状況を収集します。名前などの個人情報は送信しません。</span><a href="https://policies.google.com/technologies/partner-sites?hl=ja" target="_blank" rel="noopener noreferrer" data-i18n="privacyLink" data-i18n-link="privacyHref">Google のデータ取り扱い</a><span class="privacy-ask" hidden><button type="button" data-consent="granted" data-i18n="consentYes">許可する</button><button type="button" data-consent="denied" data-i18n="consentNo">許可しない</button></span><span class="privacy-state" hidden><span class="privacy-state-label"></span><button type="button" data-consent="change" data-i18n="consentChange">変更</button></span></p>
 </section>
@@ -110,7 +119,7 @@
     <span></span>
   </header>
   <div id="options-list" class="options-list"></div>
-  <p class="version-line" data-version="full">syuP音ゲー Ver.2.5.8</p>
+  <p class="version-line" data-version="full">syuP音ゲー Ver.2.6</p>
   <p class="hint"><span class="pc-only" data-i18n="hintOptionsPc">↑ ↓ 項目　← → 変更　ENTER 実行　ESC 戻る</span><span class="touch-only" data-i18n="hintOptionsTouch">‹ › で変更</span></p>
 </section>
 
@@ -122,7 +131,7 @@
   </header>
   <div class="about-body">
     <section class="about-card about-intro">
-      <h1>syuP<span>音ゲー</span> <small class="version-tag" data-version>Ver.2.5.8</small></h1>
+      <h1>syuP<span>音ゲー</span> <small class="version-tag" data-version>Ver.2.6</small></h1>
       <p data-i18n="aboutPurpose">syuP音ゲーは、オリジナル楽曲をゲームとして楽しんでもらう為に製作した個人開発の無料webリズムゲームです。</p>
       <p data-i18n="aboutLead">PCはキーボード、スマホはタップで遊べます。</p>
       <p id="about-facts">全42曲・11言語に対応。ダウンロードやインストールは不要で、ブラウザですぐに遊べます。</p>
@@ -142,6 +151,19 @@
       <h2>LISTEN / LINKS</h2>
       <p class="about-note" data-i18n="linksLead">syuP の音楽は各配信サービスでも聴けます。</p>
       <div id="about-links" class="link-buttons"></div>
+    </section>
+    
+    <section id="about-syupiko" class="about-card about-syupiko" hidden>
+      <h2>ABOUT SYUPIKO</h2>
+      <div class="about-sp">
+        <img class="about-sp-img" src="mascot/syupiko-normal.webp" width="800" height="900" alt="しゅぴこ" data-i18n-alt="syupikoName" loading="lazy" decoding="async">
+        <div class="about-sp-body">
+          <h3 class="about-sp-name" data-i18n="syupikoName">しゅぴこ</h3>
+          <p class="about-sp-text" data-i18n="aboutSyupikoText">syuPworks公式看板娘。&#10;ゲームや音楽、いろいろな作品を通して、みんなに楽しい時間を届けるよ！&#10;これからもよろしくね♡</p>
+          <p class="about-sp-line" data-i18n="aboutSyupikoLine">しゅぴこのLINEスタンプも販売中！</p>
+          <a class="link-button link-line" href="https://store.line.me/stickershop/author/6871678/ja" target="_blank" rel="noopener noreferrer"><span data-i18n="aboutSyupikoButton">LINEスタンプを見る</span><i aria-hidden="true">↗</i></a>
+        </div>
+      </div>
     </section>
     <section class="about-card about-history">
       <h2>UPDATE HISTORY</h2>
@@ -168,7 +190,7 @@
   <div class="item-body">
     <div id="item-list" class="item-list" role="listbox" aria-label="ITEM"></div>
     <article id="item-detail" class="item-detail" aria-live="polite">
-      <div class="item-detail-art"><img id="item-detail-img" alt="" draggable="false"></div>
+      <div class="item-detail-art"><img id="item-detail-img" alt="" draggable="false"><button type="button" id="item-zoom-open" class="item-zoom-open" data-i18n="itemZoom" hidden>拡大して見る</button></div>
       <div class="item-detail-info">
         <p id="item-detail-kind" class="item-kind"></p>
         <h2 id="item-detail-name"></h2>
@@ -178,6 +200,42 @@
     </article>
   </div>
   <p class="hint"><span class="pc-only" data-i18n="itemHintPc">↑ ↓ 選択　ESC 戻る</span><span class="touch-only">TAP TO SELECT</span></p>
+  
+  <div id="item-zoom" class="item-zoom" hidden role="dialog" aria-modal="true">
+    <div id="item-zoom-view" class="item-zoom-view"><img id="item-zoom-img" alt="" draggable="false"></div>
+    <button type="button" id="item-zoom-close" class="item-zoom-close" aria-label="×">×</button>
+  </div>
+</section>
+
+
+<section id="school-screen" class="screen school-screen" hidden data-view="menu">
+  <header class="screen-head">
+    <button type="button" class="back" data-action="school-back" aria-label="タイトルへ戻る" data-i18n-aria="backToTitle">‹ TITLE</button>
+    <p class="eyebrow" id="school-name"></p>
+    <span id="school-progress" class="school-progress"></span>
+  </header>
+  <div id="school-menu" class="school-menu">
+    <div class="school-menu-teacher"><img id="school-menu-teacher" alt="" draggable="false"><div id="school-menu-bubble" class="school-bubble" data-wrap="" aria-live="polite"><p id="school-menu-text"></p></div></div>
+    <nav id="school-list" class="school-list" aria-label="LESSONS"></nav>
+  </div>
+  <div id="school-lesson" class="school-lesson" hidden>
+    <div class="school-head"><p id="school-period" class="school-period"></p><h2 id="school-title"></h2><div id="school-steps" class="school-steps" role="img"></div></div>
+    <div class="school-stage">
+      <div class="school-teacher"><img id="school-teacher" alt="" draggable="false"></div>
+      <div class="school-main">
+        <div id="school-bubble" class="school-bubble" data-wrap="" aria-live="polite"><p id="school-text"></p></div>
+        <div id="school-board" class="school-board"></div>
+        <div id="school-actions" class="school-actions" hidden></div>
+      </div>
+    </div>
+    <nav class="school-controls">
+      <button type="button" id="school-replay" data-action="school-replay"></button>
+      <button type="button" id="school-skip" data-action="school-skip"></button>
+      <button type="button" id="school-next" class="primary" data-action="school-next"></button>
+      <button type="button" id="school-to-menu" data-action="school-to-menu"></button>
+    </nav>
+  </div>
+  <p id="school-hint" class="hint"></p>
 </section>
 
 <section id="calibrate-screen" class="screen calibrate-screen" hidden>
